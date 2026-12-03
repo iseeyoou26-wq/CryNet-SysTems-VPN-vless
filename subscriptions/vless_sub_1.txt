@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 2
-# Обновлено: 2026-12-03 21:09:16
+# Обновлено: 2026-12-03 21:10:01
 
 vless://ca416814-a49f-4994-8558-b0475df6b217@46.8.220.11:443?encryption=none&pbk=xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q&security=reality&sid=4a6efd81&sni=tvsportslive.fr&type=tcp&fp=qq#%F0%9F%87%AF%F0%9F%87%B2%20Jamaica%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vless://ca416814-a49f-4994-8558-b0475df6b217@46.8.220.11:443?encryption=none&pbk=xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q&security=reality&sid=4a6efd81&sni=tvsportslive.fr&type=tcp&fp=ios#%F0%9F%87%AF%F0%9F%87%B2%20Jamaica%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
