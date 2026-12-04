@@ -1,5 +1,5 @@
 # Подписка #1
 # Всего: 1
-# Обновлено: 2026-12-04 19:54:44
+# Обновлено: 2026-12-04 19:59:19
 
 vless://ce4d6f04-c2e2-4b05-be66-8ca4850f859b@185.86.147.241:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cindercore.dev&fp=firefox&pbk=1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18&sid=59eee550a1014198#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D%20VK
