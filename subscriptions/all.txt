@@ -1,8 +1,9 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 4
-# Обновлено: 2026-12-04 08:21:29
+# Всего: 5
+# Обновлено: 2026-12-04 08:28:59
 
-vless://ce4d6f04-c2e2-4b05-be66-8ca4850f859b@80.93.187.72:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn127.storage-f4a1.com&pbk=voquRDCamuGV8Gv3rtdXMmT-jdWSYeS02ElcYMlU3AI&sid=d427447fe32f4c5c&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 vless://4035253a-9374-4eea-9da1-acd304dc7c9d@78.40.219.243:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=edge.copperkiln.top&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+vless://ce4d6f04-c2e2-4b05-be66-8ca4850f859b@80.93.187.72:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn127.storage-f4a1.com&pbk=voquRDCamuGV8Gv3rtdXMmT-jdWSYeS02ElcYMlU3AI&sid=d427447fe32f4c5c&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&sni=t29.emnode.top&allowInsecure=1
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top
+vless://6da5b530-53a8-48f4-a135-01059342d1e9@pawuk.belka.tv:443?type=tcp&headerType=none&security=reality&encryption=none&sni=pawuk.belka.tv&fp=firefox&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&flow=xtls-rprx-vision#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%5B%2ACIDR%5D
