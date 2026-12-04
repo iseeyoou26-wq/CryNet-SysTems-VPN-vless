@@ -1,5 +1,5 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 0
-# Обновлено: 2026-12-04 13:59:28
+# Всего: 1
+# Обновлено: 2026-12-04 14:38:12
 
-# Пока нет рабочих конфигов
+vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@179.43.188.10:8443?encryption=none&type=grpc&mode=gun&security=reality&sni=no.aksay.pro&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
