@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 5
-# Обновлено: 2026-12-04 08:28:59
+# Обновлено: 2026-12-04 08:29:32
 
 vless://4035253a-9374-4eea-9da1-acd304dc7c9d@78.40.219.243:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=edge.copperkiln.top&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 vless://ce4d6f04-c2e2-4b05-be66-8ca4850f859b@80.93.187.72:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn127.storage-f4a1.com&pbk=voquRDCamuGV8Gv3rtdXMmT-jdWSYeS02ElcYMlU3AI&sid=d427447fe32f4c5c&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
