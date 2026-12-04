@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 3
-# Обновлено: 2026-12-04 14:49:56
+# Обновлено: 2026-12-04 14:56:23
 
 vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@179.43.188.10:8443?encryption=none&type=grpc&mode=gun&security=reality&sni=no.aksay.pro&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@666c5ax.pl7.nodegate.club:443?encryption=none&type=tcp&security=reality&sni=666c5ax.pl7.nodegate.club&pbk=yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q&sid=46ec3354b646c793&fp=firefox&spx=/#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%5B%2ACIDR%5D
