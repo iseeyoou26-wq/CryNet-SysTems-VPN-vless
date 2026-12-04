@@ -1,9 +1,10 @@
 # Подписка #1
-# Всего: 5
-# Обновлено: 2026-12-04 12:33:02
+# Всего: 6
+# Обновлено: 2026-12-04 12:39:17
 
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@172.86.66.176:35693?encryption=none&security=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Innenstadt%20I%29%20%7C%20%5BBL%5D
 vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@waw.projectcube.tech:8443?encryption=none&type=grpc&mode=gun&security=reality&sni=waw.projectcube.tech&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28Praga-P%C3%B3%C5%82noc%29%20%7C%20%5BBL%5D
 vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@179.43.188.10:8443?encryption=none&type=grpc&mode=gun&security=reality&sni=no.aksay.pro&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 ss://eGNoYWNoYTIwLWlldGYtcG9seTEzMDU6QTFIT0ZGNCtxTERja2RuVktwTmU2bG1xUXB5NExLcXNHakdVY3FoSHBVST0=@dlc.deltapc.digital:8080
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@83.171.241.144:443?security=reality&sni=e60764t.pl7.nodegate.club&fp=firefox&pbk=PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU&sid=e28362d4f89cc20d#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%5B%2ACIDR%5D
+vless://a3b65e6f-da5e-408b-ad9a-e3f648e6ccec@45.133.149.215:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=172808t.se2.nodegate.club&fp=firefox&pbk=lcRodK8vPxPqi7RU4DhHR8b9L_d9BNAr71RHgYL61TI&sid=2844c738feca59ad&type=tcp&headerType=none#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B%2ACIDR%5D
