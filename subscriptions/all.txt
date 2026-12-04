@@ -1,7 +1,8 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 48
-# Обновлено: 2026-12-04 04:53:10
+# Всего: 50
+# Обновлено: 2026-12-04 04:54:03
 
+vless://b3ab3d94-87b3-270f-8fb0-51982405961f@relay.api.fx-srv.org:443?type=tcp&security=reality&fp=firefox&pbk=B953WHAZNprj4SsZ4pFbD-inwet9uMVv3oOe420oYjo&sid=8341ca869ed81124&sni=api.mindbox.ru#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5BSNI-RU%5D%20api.mindbox.ru
 vless://cb91917a-3fc3-3458-a8de-927625dd4283@85.198.96.25:443?flow=xtls-rprx-vision&security=reality&sni=85.198.96.25&fp=edge&pbk=5VmXHSwstujNTK2w79J7lDqsHmTMkVQvoY9oUFq7Gwg&sid=1ed136481e0ede74#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 vless://cb91917a-3fc3-4876-a8de-927625dd4283@eu124.cdn77.icu:20022?encryption=none&type=tcp&security=reality&sni=eu95.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&fp=firefox#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%5B%2ACIDR%5D
 vless://cb91917a-3fc3-4876-a8de-927625dd4283@94.183.195.211:20029?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B%2ACIDR%5D
@@ -33,6 +34,7 @@ vless://cb91917a-3fc3-4876-a8de-927625dd4283@94.183.195.211:20026?security=reali
 vless://cb91917a-3fc3-4876-a8de-927625dd4283@eu124.cdn77.icu:20026?encryption=none&type=tcp&security=reality&sni=eu124.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&fp=firefox#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B%2ACIDR%5D
 vless://cb91917a-3fc3-4876-a8de-927625dd4283@94.183.195.211:20069?security=reality&sni=eu83.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#%F0%9F%87%BA%F0%9F%87%BF%20Uzbekistan%20%5B%2ACIDR%5D
 vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&security=reality&sni=absolute-disaster.org&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+vless://0a7901a8-2824-4104-b021-f80e0d8115b5@auto.srv.fx-srv.org:8443?encryption=none&type=tcp&security=reality&sni=yandex.ru&pbk=zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c&sid=cff755b6abaaac41&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%5BSNI-RU%5D%20yandex.ru
 vless://cb91917a-3fc3-4876-a8de-927625dd4283@eu124.cdn77.icu:20069?encryption=none&type=tcp&security=reality&sni=eu83.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&fp=firefox#%F0%9F%87%BA%F0%9F%87%BF%20Uzbekistan%20%5B%2ACIDR%5D
 vless://cb91917a-3fc3-4876-a8de-927625dd4283@eu124.cdn77.icu:20082?encryption=none&type=tcp&security=reality&sni=eu124.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&fp=firefox#%F0%9F%87%AA%F0%9F%87%AC%20Egypt%20%5B%2ACIDR%5D
 vless://cb91917a-3fc3-4876-a8de-927625dd4283@94.183.195.211:20082?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#%F0%9F%87%AA%F0%9F%87%AC%20Egypt%20%5B%2ACIDR%5D
