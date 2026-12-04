@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 48
-# Обновлено: 2026-12-04 04:52:09
+# Обновлено: 2026-12-04 04:53:10
 
 vless://cb91917a-3fc3-3458-a8de-927625dd4283@85.198.96.25:443?flow=xtls-rprx-vision&security=reality&sni=85.198.96.25&fp=edge&pbk=5VmXHSwstujNTK2w79J7lDqsHmTMkVQvoY9oUFq7Gwg&sid=1ed136481e0ede74#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 vless://cb91917a-3fc3-4876-a8de-927625dd4283@eu124.cdn77.icu:20022?encryption=none&type=tcp&security=reality&sni=eu95.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&fp=firefox#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%5B%2ACIDR%5D
