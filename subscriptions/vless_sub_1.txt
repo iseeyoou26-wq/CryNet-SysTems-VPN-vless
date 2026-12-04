@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 3
-# Обновлено: 2026-12-04 04:40:41
+# Обновлено: 2026-12-04 04:42:06
 
 vless://3f053e97-3329-459c-bf20-d8c74ca7d03a@95.81.123.150:8443?encryption=none&type=tcp&security=reality&sni=make-academy.ru&pbk=oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs&sid=11fabcaec9235f38&fp=firefox#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%2C%20Prague%20%7C%20%5BBL%5D
 vless://d74240a9-5af9-4377-b2ca-68c3f8a5dba5@di.katooniha.my.id:443?security=tls&type=ws&host=snapp.ir&sni=di.katooniha.my.id&fp=chrome&alpn=http%2F1.1&echForceQuery=full#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AE%F0%9F%87%B3%20%7C%20%5BBL%5D
