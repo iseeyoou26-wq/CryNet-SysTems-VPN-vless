@@ -1,0 +1,12 @@
+# Подписка #1
+# Всего: 8
+# Обновлено: 2026-12-05 04:15:58
+
+vless://31860780-52e5-4778-883f-899b6a478a0e@my-kajang-01.822997.xyz:50022/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=apple.com&fp=firefox&security=reality&pbk=o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs&sid=0e27c135&packetEncoding=xudp#%F0%9F%87%B2%F0%9F%87%BE%20Malaysia%2C%20Shah%20Alam%20%28U12%20Shah%20Alam%29%20%7C%20%5BBL%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@e2vk.mediastok.shop:2412?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=e2vk.mediastok.shop&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@85.11.161.246:2412?flow=xtls-rprx-vision&security=reality&sni=e2vk.mediastok.shop&fp=firefox&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@u7ks.mediastok.shop:2408?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=u7ks.mediastok.shop&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Bern%20%7C%20%5BBL%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@45.59.125.74:2408?flow=xtls-rprx-vision&security=reality&sni=u7ks.mediastok.shop&fp=firefox&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Bern%20%7C%20%5BBL%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@h6zp.mediastok.shop:2404?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=h6zp.mediastok.shop&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@85.11.161.246:2404?flow=xtls-rprx-vision&security=reality&sni=h6zp.mediastok.shop&fp=firefox&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@n2bc.mediastok.shop:2414?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=n2bc.mediastok.shop&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%7C%20%5BBL%5D
