@@ -1,8 +1,8 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 4
-# Обновлено: 2026-12-05 12:42:27
+# Обновлено: 2026-12-05 12:47:01
 
-vless://1c5bd7a5-319e-206c-9454-e60e6acb8f39@eu124.cdn77.icu:20034?type=tcp&security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#%F0%9F%87%AD%F0%9F%87%BA%20Hungary%20%5B%2ACIDR%5D
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20084?type=tcp&headerType=none&security=reality&encryption=none&sni=eu122.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#%F0%9F%87%B8%F0%9F%87%AE%20Slovenia%20%5B%2ACIDR%5D
 vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20038?type=tcp&security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#%F0%9F%87%AE%F0%9F%87%B6%20Iraq%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20033?type=tcp&security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%5B%2ACIDR%5D
-vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20084?type=tcp&headerType=none&security=reality&encryption=none&sni=eu122.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#%F0%9F%87%B8%F0%9F%87%AE%20Slovenia%20%5B%2ACIDR%5D
+vless://1c5bd7a5-319e-206c-9454-e60e6acb8f39@eu124.cdn77.icu:20034?type=tcp&security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#%F0%9F%87%AD%F0%9F%87%BA%20Hungary%20%5B%2ACIDR%5D
