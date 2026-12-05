@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 11
-# Обновлено: 2026-12-05 06:00:16
+# Обновлено: 2026-12-05 06:01:05
 
 vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@139.100.197.164:443?flow=xtls-rprx-vision&security=reality&sni=d7k4586wr2.edge-origin.space&fp=firefox&pbk=xJZgy1PaEukFZ06H3VV64iLhA8nlAj2MYwC68BKA5Sc#%F0%9F%87%BB%F0%9F%87%AE%20U.S.%20Virgin%20Islands%20%5B%2ACIDR%5D
 trojan://5U7REMJj-c9nDNYgsn7raMt3hPL4YKPm@46.182.24.216:35251?security=tls&sni=edge-k7n4p9w2.secured-by-tenzo.sbs&alpn=h2%2Chttp%2F1.1&fp=edge
