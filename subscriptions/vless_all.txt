@@ -1,6 +1,5 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 2
-# Обновлено: 2026-12-06 00:10:04
+# Всего: 0
+# Обновлено: 2026-12-06 01:17:52
 
-vless://396c8904-49bf-4d4f-828e-ce86298e19f6@89.208.209.80:2113?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&sid=11f303a9ff001d7c&sni=86ad93.relay-edge.net#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%5B%2ACIDR%5D%20VK
-vless://396c8904-49bf-4d4f-828e-ce86298e19f6@89.208.210.17:2105?flow=xtls-rprx-vision&security=reality&sni=83df0a.relay-edge.net&fp=qq&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&sid=11f303a9ff001d7c&encryption=none&type=tcp#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%20%5B%2ACIDR%5D%20VK
+# Пока нет рабочих конфигов
