@@ -1,5 +1,6 @@
 # Подписка #1
-# Всего: 1
-# Обновлено: 2026-12-05 11:08:40
+# Всего: 2
+# Обновлено: 2026-12-05 12:36:08
 
-vless://31860780-52e5-4778-883f-899b6a478a0e@my-kajang-01.822997.xyz:50022/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=apple.com&fp=firefox&security=reality&pbk=o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs&sid=0e27c135&packetEncoding=xudp#%F0%9F%87%B2%F0%9F%87%BE%20Malaysia%2C%20Shah%20Alam%20%28U12%20Shah%20Alam%29%20%7C%20%5BBL%5D
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20084?type=tcp&headerType=none&security=reality&encryption=none&sni=eu122.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#%F0%9F%87%B8%F0%9F%87%AE%20Slovenia%20%5B%2ACIDR%5D
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20033?type=tcp&security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%5B%2ACIDR%5D
