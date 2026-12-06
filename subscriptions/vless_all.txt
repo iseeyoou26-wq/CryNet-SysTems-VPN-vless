@@ -1,7 +1,5 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 3
-# Обновлено: 2026-12-06 03:20:20
+# Всего: 0
+# Обновлено: 2026-12-06 04:29:19
 
-vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?host=sg2.encryzon.com&security=none&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@201.34.159.9:31005?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=OlNE_TbOXwKB65wqG2OdLI6kC7AWEaXldVYfes1Vhi4&security=reality&sid=9b4eca3410e5c997&sni=91a7584650df.j.cloudfront.hls.ttvnw.net&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%5B%2ACIDR%5D
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@201.34.159.9:31001?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc&security=reality&sid=5bc6cbb663c9561d&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
+# Пока нет рабочих конфигов
