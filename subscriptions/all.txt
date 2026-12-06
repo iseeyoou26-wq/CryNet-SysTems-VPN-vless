@@ -1,5 +1,5 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 1
-# Обновлено: 2026-12-06 19:46:13
+# Обновлено: 2026-12-06 19:46:57
 
 vless://b320a94d-a76d-4f0b-b6af-bfb89a6d2a5c@82.202.157.57:443?flow=xtls-rprx-vision&security=reality&sni=share.zhaopn.xyz&fp=firefox&pbk=mdA5ZBHMErRWnpP0XhRgKHt9vbKLpfVPxkmlHxrPOg4&sid=7d9724c85fb9711a#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%5B%2ACIDR%5D
