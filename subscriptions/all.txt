@@ -1,5 +1,6 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 0
-# Обновлено: 2026-12-06 17:45:58
+# Всего: 2
+# Обновлено: 2026-12-06 18:02:22
 
-# Пока нет рабочих конфигов
+vless://b4887bab-f981-43d3-8d74-43390cc7bc10@92.243.74.21:443?flow=xtls-rprx-vision&security=reality&sni=gm2.omgcloud.ru&fp=edge&pbk=dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%5BBL%5D
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@196.242.10.24:443?security=reality&sni=ea22e7t.es4.nodegate.club&fp=firefox&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&sid=efe2b02155fac1e4#%F0%9F%87%AA%F0%9F%87%B8%20Spain%2C%20Valencia%20%7C%20%5BBL%5D
