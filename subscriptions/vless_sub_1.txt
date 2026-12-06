@@ -1,6 +1,5 @@
 # Подписка #1
-# Всего: 2
-# Обновлено: 2026-12-06 18:13:55
+# Всего: 1
+# Обновлено: 2026-12-06 19:43:44
 
-vless://b4887bab-f981-43d3-8d74-43390cc7bc10@92.243.74.21:443?flow=xtls-rprx-vision&security=reality&sni=gm2.omgcloud.ru&fp=edge&pbk=dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%5BBL%5D
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@196.242.10.24:443?security=reality&sni=ea22e7t.es4.nodegate.club&fp=firefox&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&sid=efe2b02155fac1e4#%F0%9F%87%AA%F0%9F%87%B8%20Spain%2C%20Valencia%20%7C%20%5BBL%5D
+vless://b320a94d-a76d-4f0b-b6af-bfb89a6d2a5c@82.202.157.57:443?flow=xtls-rprx-vision&security=reality&sni=share.zhaopn.xyz&fp=firefox&pbk=mdA5ZBHMErRWnpP0XhRgKHt9vbKLpfVPxkmlHxrPOg4&sid=7d9724c85fb9711a#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%5B%2ACIDR%5D
