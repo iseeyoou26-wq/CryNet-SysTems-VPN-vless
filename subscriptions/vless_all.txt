@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 5
-# Обновлено: 2026-12-07 01:44:08
+# Обновлено: 2026-12-07 01:45:24
 
 vless://ded9326b-d356-4828-8471-a19b57758e9a@217.69.167.78:43000?type=tcp&headerType=none&security=reality&encryption=none&fp=chrome&pbk=87AQj9f58xKXJTt-lNngPAPqrOeZRm6LsYJRC-00MjQ&sid=b9036f40&flow=xtls-rprx-vision#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%AC%20%7C%20%5BBL%5D
 vless://ded9326b-d356-4828-8471-a19b57758e9a@217.69.167.78:43000?flow=xtls-rprx-vision&security=reality&sni=217.69.167.78&fp=firefox&pbk=87AQj9f58xKXJTt-lNngPAPqrOeZRm6LsYJRC-00MjQ&sid=b9036f40#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%AC%20%7C%20%5BBL%5D
