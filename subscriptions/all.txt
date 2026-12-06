@@ -1,9 +1,10 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 5
-# Обновлено: 2026-12-07 01:45:24
+# Всего: 6
+# Обновлено: 2026-12-07 01:47:25
 
 vless://ded9326b-d356-4828-8471-a19b57758e9a@217.69.167.78:43000?type=tcp&headerType=none&security=reality&encryption=none&fp=chrome&pbk=87AQj9f58xKXJTt-lNngPAPqrOeZRm6LsYJRC-00MjQ&sid=b9036f40&flow=xtls-rprx-vision#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%AC%20%7C%20%5BBL%5D
 vless://ded9326b-d356-4828-8471-a19b57758e9a@217.69.167.78:43000?flow=xtls-rprx-vision&security=reality&sni=217.69.167.78&fp=firefox&pbk=87AQj9f58xKXJTt-lNngPAPqrOeZRm6LsYJRC-00MjQ&sid=b9036f40#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%AC%20%7C%20%5BBL%5D
 vmess://eyJhZGQiOiJzMTIuZWNvdGVsbmV0d29yay5jb20iLCJpZCI6IjFiNGVlYTA0LWIyY2QtNDRjMi1iMjc0LWZmZjYwYjc0YTZkNyIsIm5ldCI6InRjcCIsInBvcnQiOiI0NDU4MCIsInBzIjoiLvCWpZQg3YEgy5bWtPCfm7jgvITLlsKwLiB8IFtCTF0iLCJzY3kiOiJhdXRvIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJhaWQiOiIwIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
 vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@usanode.velox-network.org:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100&security=reality&sid=a1ab5a56bcca12&sni=usanode.velox-network.org&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
 vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@172.96.164.67:443?flow=xtls-rprx-vision&security=reality&sni=usanode.velox-network.org&fp=firefox&pbk=3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100&sid=a1ab5a56bcca12#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
+vless://b320a94d-a76d-4f0b-b6af-bfb89a6d2a5c@ingress.zhaopn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=mdA5ZBHMErRWnpP0XhRgKHt9vbKLpfVPxkmlHxrPOg4&security=reality&sid=7d9724c85fb9711a&sni=share.zhaopn.xyz&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%5B%2ACIDR%5D
