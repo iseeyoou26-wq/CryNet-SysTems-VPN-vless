@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 35
-# Обновлено: 2026-12-07 01:51:27
+# Обновлено: 2026-12-07 01:52:33
 
 vless://edbe36cb-e322-4e10-ad34-36e6ea72c543@94.228.173.98:443?flow=xtls-rprx-vision&security=reality&sni=rjg9yv8fm2a.cachelane.website&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 vless://625b079b-68be-4b12-9fcc-17e6b467c261@81.163.22.175:4443?flow=xtls-rprx-vision&security=reality&sni=eh.vk.ru&fp=edge&pbk=KIA2cXP0NCnJ3EuwRI4pPENSWhf17D_GJFaRetPfkEM&sid=eb2d4d05fe8ae476#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
