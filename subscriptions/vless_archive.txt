@@ -1,6 +1,10 @@
 # АРХИВ
-# Всего: 377
+# Всего: 381
 
+vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
 vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@89.208.211.44:443?alpn=h2&encryption=none&extra=null&mode=auto&path=%2F&security=tls&sni=6e9bf2c2.ferrin.uk&type=xhttp&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK
 vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@89.208.211.44:443?encryption=none&security=tls&sni=6e9bf2c2.ferrin.uk&type=xhttp&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK
 vless://755c079d-0ac7-4e1f-abc7-ce3393823282@89.208.211.44:443?type=xhttp&security=tls&sni=755c079d.ferrin.uk&mode=auto&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK
