@@ -1,12 +1,6 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 8
-# Обновлено: 2026-12-07 20:14:13
+# Всего: 2
+# Обновлено: 2026-12-07 21:15:40
 
-vless://b12f4515-d42a-44e8-a657-61aca6203cb9@r3.seguroservice.ru:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=sub2.seguroservice.ru&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-vless://b12f4515-d42a-44e8-a657-61aca6203cb9@r3.seguroservice.ru:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=sub2.seguroservice.ru&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://b12f4515-d42a-44e8-a657-61aca6203cb9@r3.seguroservice.ru:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=sub2.seguroservice.ru&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-vless://b12f4515-d42a-44e8-a657-61aca6203cb9@r3.seguroservice.ru:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=sub2.seguroservice.ru&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://b12f4515-d42a-44e8-a657-61aca6203cb9@r3.seguroservice.ru:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=sub2.seguroservice.ru&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@kfz.enzonic.dev:443?path=%2F&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=kfz.enzonic.dev#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Gravelines%20%7C%20%5BBL%5D
-vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@kfz.enzonic.dev:443?type=ws&security=tls&fp=chrome&sni=kfz.enzonic.dev#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Gravelines%20%7C%20%5BBL%5D
-vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?host=sg2.encryzon.com&security=none&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vmess://eyJhZGQiOiJzMTIuZWNvdGVsbmV0d29yay5jb20iLCJhaWQiOiIwIiwiaG9zdCI6InMxMi5lY290ZWxuZXR3b3JrLmNvbSIsImlkIjoiMWI0ZWVhMDQtYjJjZC00NGMyLWIyNzQtZmZmNjBiNzRhNmQ3IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiNDQ1ODAiLCJwcyI6IvCfjJAgQW55Y2FzdC1JUCB8IPCfh6nwn4eqIHwgW0JMXSIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
+vmess://eyJ2IjoiMiIsInBzIjoi8J+MkCBBbnljYXN0LUlQIHwg8J+HqfCfh6og8J+Hs/Cfh7EgfCBbQkxdIiwiYWRkIjoiczEyLmVjb3RlbG5ldHdvcmsuY29tIiwicG9ydCI6IjQ0NTgwIiwiaWQiOiIxYjRlZWEwNC1iMmNkLTQ0YzItYjI3NC1mZmY2MGI3NGE2ZDciLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoiIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
