@@ -1,5 +1,5 @@
 # Подписка #1
 # Всего: 1
-# Обновлено: 2026-12-07 22:43:48
+# Обновлено: 2026-12-07 23:48:23
 
-vless://45e66283-51ea-4184-8104-bef27b73b989@92.243.66.216:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=9a7c6ct.msk5.hopnode.icu&fp=firefox&security=reality&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&packetEncoding=xudp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@87.232.123.63:443?flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=firefox&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&sid=be7988e8#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
