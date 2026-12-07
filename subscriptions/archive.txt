@@ -1,6 +1,7 @@
 # АРХИВ
-# Всего: 608
+# Всего: 609
 
+vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20%5B%2ACIDR%5D%20VK
 vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
 vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
 vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
