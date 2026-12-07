@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 4
-# Обновлено: 2026-12-07 04:59:57
+# Обновлено: 2026-12-07 05:00:57
 
 vless://b12f4515-d42a-44e8-a657-61aca6203cb9@185.220.34.85:443?flow=xtls-rprx-vision&security=reality&sni=sub.seguroservice.ru&fp=firefox&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%5B%2ACIDR%5D
 vless://b12f4515-d42a-44e8-a657-61aca6203cb9@185.254.189.85:443?flow=xtls-rprx-vision&security=reality&sni=sub2.seguroservice.ru&fp=firefox&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
