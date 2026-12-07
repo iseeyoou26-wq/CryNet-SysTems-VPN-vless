@@ -1,6 +1,10 @@
 # АРХИВ
-# Всего: 376
+# Всего: 380
 
+vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
 vless://755c079d-0ac7-4e1f-abc7-ce3393823282@89.208.211.44:443?type=xhttp&security=tls&sni=755c079d.ferrin.uk&mode=auto&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK
 vless://b5d2e38d-8125-4f52-8d58-f00c69e8f95f@89.208.211.44:443?security=tls&sni=b5d2e38d.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK
 vless://5d6d00c7-04b0-44f4-9393-15ccf1b1eb21@5.182.4.113:2119?flow=xtls-rprx-vision&security=reality&sni=s3-msk.storage.bymsystems.uk&pbk=_LgAz-bBWD_29-D-EUSTAoVT9nQaS0VPLMHScBJrnlo&sid=9141cf074f5a8f54&fp=chrome#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
