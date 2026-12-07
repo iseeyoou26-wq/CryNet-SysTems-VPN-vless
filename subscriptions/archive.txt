@@ -1,6 +1,7 @@
 # АРХИВ
-# Всего: 380
+# Всего: 381
 
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@87.232.123.63:443?flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=firefox&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&sid=be7988e8#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
 vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
 vless://fd28c233-ff83-4273-9b75-c84a56ecac7b@138.16.184.215:443?encryption=none&flow=xtls-rprx-vision&pbk=RTUyXYwDCYdx1_P-uT4-8TLSW6IAKeWKbh3HwqNFTD0&security=reality&sid=15d14dc53688368c&sni=www.yandex.ru&type=tcp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
