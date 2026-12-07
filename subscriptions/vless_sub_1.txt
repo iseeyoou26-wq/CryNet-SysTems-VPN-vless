@@ -1,11 +1,7 @@
 # Подписка #1
-# Всего: 7
-# Обновлено: 2026-12-07 18:45:39
+# Всего: 3
+# Обновлено: 2026-12-07 20:05:13
 
-vless://b12f4515-d42a-44e8-a657-61aca6203cb9@r3.seguroservice.ru:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=sub2.seguroservice.ru&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D
-vless://b12f4515-d42a-44e8-a657-61aca6203cb9@r3.seguroservice.ru:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=sub2.seguroservice.ru&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D
-vless://IMBAVPN_ebe820b6_1_2@93.189.231.58:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=93.189.231.58&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://IMBAVPN_ebe820b6_1_2@93.189.231.58:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=93.189.231.58&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://b12f4515-d42a-44e8-a657-61aca6203cb9@r3.seguroservice.ru:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=sub2.seguroservice.ru&pbk=ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU&sid=0ec87f5575bcd41d&fp=qq#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D
-vless://IMBAVPN_ebe820b6_1_2@93.189.231.58:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=93.189.231.58&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-vless://IMBAVPN_ebe820b6_1_2@93.189.231.58:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=93.189.231.58&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@kfz.enzonic.dev:443?path=%2F&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=kfz.enzonic.dev#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Gravelines%20%7C%20%5BBL%5D
+vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@kfz.enzonic.dev:443?type=ws&security=tls&fp=chrome&sni=kfz.enzonic.dev#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Gravelines%20%7C%20%5BBL%5D
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?host=sg2.encryzon.com&security=none&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
