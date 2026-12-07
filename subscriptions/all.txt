@@ -1,6 +1,9 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 2
-# Обновлено: 2026-12-07 21:16:25
+# Всего: 5
+# Обновлено: 2026-12-07 21:19:43
 
+vless://45e66283-51ea-4184-8104-bef27b73b989@92.243.66.216:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=9a7c6ct.msk5.hopnode.icu&fp=firefox&security=reality&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&packetEncoding=xudp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
+vless://674a9b19-5c04-4041-a453-135d41eb8aae@170.114.45.6:80?security=none&type=ws&host=LK-FREE.crazyhearthacker.store&path=/@Mr_crazy_Heart_Hacker#%F0%9F%87%B1%F0%9F%87%B0%20Sri%20Lanka%2C%20Battaramulla%20%7C%20%5BBL%5D
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?host=sg2.encryzon.com&security=none&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vmess://eyJhZGQiOiJzMTIuZWNvdGVsbmV0d29yay5jb20iLCJhaWQiOiIwIiwiaG9zdCI6InMxMi5lY290ZWxuZXR3b3JrLmNvbSIsImlkIjoiMWI0ZWVhMDQtYjJjZC00NGMyLWIyNzQtZmZmNjBiNzRhNmQ3IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiNDQ1ODAiLCJwcyI6IvCfjJAgQW55Y2FzdC1JUCB8IPCfh6nwn4eqIHwgW0JMXSIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
 vmess://eyJ2IjoiMiIsInBzIjoi8J+MkCBBbnljYXN0LUlQIHwg8J+HqfCfh6og8J+Hs/Cfh7EgfCBbQkxdIiwiYWRkIjoiczEyLmVjb3RlbG5ldHdvcmsuY29tIiwicG9ydCI6IjQ0NTgwIiwiaWQiOiIxYjRlZWEwNC1iMmNkLTQ0YzItYjI3NC1mZmY2MGI3NGE2ZDciLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoiIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
