@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 3
-# Обновлено: 2026-12-07 16:53:35
+# Обновлено: 2026-12-07 16:54:12
 
 vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@5.45.82.23:443?flow=xtls-rprx-vision&security=reality&sni=tr.staticedge.cloud&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&sid=3019a6f3ed332ef1&fp=qq#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20%5B%2ACIDR%5D
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuPCfh6wgU2luZ2Fwb3JlLCBFdW5vcyB8IFtCTF0iLCJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJwb3J0IjoiMTAwODYiLCJpZCI6ImI4MzEzODFkLTYzMjQtNGQ1My1hZDRmLThjZGE0OGIzMDgxMSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiJ9
