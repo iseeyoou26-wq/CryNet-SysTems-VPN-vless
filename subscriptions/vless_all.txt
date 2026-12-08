@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 5
-# Обновлено: 2026-12-08 16:10:49
+# Обновлено: 2026-12-08 16:11:31
 
 vless://e0c9e48a-381c-457b-ad39-e482add79e44@168.113.140.230:13443?flow=xtls-rprx-vision&security=reality&sni=168.113.140.230&pbk=ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg&sid=9a352ffdf73da293&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
 vless://e0c9e48a-381c-457b-ad39-e482add79e44@168.113.140.230:13443?flow=xtls-rprx-vision&security=reality&sni=168.113.140.230&pbk=ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg&sid=9a352ffdf73da293&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
