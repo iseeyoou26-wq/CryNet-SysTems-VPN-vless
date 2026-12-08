@@ -1,12 +1,12 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 8
-# Обновлено: 2026-12-08 09:10:47
+# Обновлено: 2026-12-08 09:11:40
 
 vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:443?flow=xtls-rprx-vision&security=reality&sni=fi-sn.shelter-vpn.site&fp=firefox&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&sid=fd68f2d46eb72c06#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Riga%20%7C%20%5BBL%5D
-vless://cced1865-9945-4c22-ac28-29a5ffb32e87@84.38.187.190:443?flow=xtls-rprx-vision&security=reality&sni=vishnya.mycapibara.ru&pbk=SRCGMAj0TWGUTmlflfrwZtcOfMCATZhUn4SrC6REoEM&sid=978223ed14296435&fp=ios#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20%5B%2ACIDR%5D
-vless://cced1865-9945-4c22-ac28-29a5ffb32e87@84.38.187.190:443?flow=xtls-rprx-vision&security=reality&sni=vishnya.mycapibara.ru&pbk=SRCGMAj0TWGUTmlflfrwZtcOfMCATZhUn4SrC6REoEM&sid=978223ed14296435&fp=firefox#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20%5B%2ACIDR%5D
-vless://cced1865-9945-4c22-ac28-29a5ffb32e87@84.38.187.190:443?flow=xtls-rprx-vision&security=reality&sni=vishnya.mycapibara.ru&pbk=SRCGMAj0TWGUTmlflfrwZtcOfMCATZhUn4SrC6REoEM&sid=978223ed14296435&fp=edge#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20%5B%2ACIDR%5D
 vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?flow=xtls-rprx-vision&security=reality&sni=aa4de5t.se-p1.hopnode.icu&fp=firefox&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&sid=227f99523234d6c5#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20%C3%84lvsj%C3%B6%20%7C%20%5BBL%5D
+vless://cced1865-9945-4c22-ac28-29a5ffb32e87@84.38.187.190:443?flow=xtls-rprx-vision&security=reality&sni=vishnya.mycapibara.ru&pbk=SRCGMAj0TWGUTmlflfrwZtcOfMCATZhUn4SrC6REoEM&sid=978223ed14296435&fp=edge#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20%5B%2ACIDR%5D
+vless://cced1865-9945-4c22-ac28-29a5ffb32e87@84.38.187.190:443?flow=xtls-rprx-vision&security=reality&sni=vishnya.mycapibara.ru&pbk=SRCGMAj0TWGUTmlflfrwZtcOfMCATZhUn4SrC6REoEM&sid=978223ed14296435&fp=firefox#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20%5B%2ACIDR%5D
+vless://cced1865-9945-4c22-ac28-29a5ffb32e87@84.38.187.190:443?flow=xtls-rprx-vision&security=reality&sni=vishnya.mycapibara.ru&pbk=SRCGMAj0TWGUTmlflfrwZtcOfMCATZhUn4SrC6REoEM&sid=978223ed14296435&fp=ios#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20%5B%2ACIDR%5D
 vless://d5b9b669-40f8-4cbb-9920-073e63301391@177.1.189.70:2085?flow=xtls-rprx-vision&security=reality&sni=ams.shelter-vpn.site&fp=firefox&pbk=y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg&sid=19e7c4a5b3d2f841#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Siu%20Sai%20Wan%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@77.221.151.191:443?flow=xtls-rprx-vision&security=reality&sni=tr.staticedge.cloud&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&sid=3019a6f3ed332ef1&fp=ios#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20%5B%2ACIDR%5D
 vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@77.221.151.191:443?flow=xtls-rprx-vision&security=reality&sni=tr.staticedge.cloud&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&sid=3019a6f3ed332ef1&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20%5B%2ACIDR%5D
+vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@77.221.151.191:443?flow=xtls-rprx-vision&security=reality&sni=tr.staticedge.cloud&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&sid=3019a6f3ed332ef1&fp=ios#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20%5B%2ACIDR%5D
