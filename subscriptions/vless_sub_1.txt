@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 18
-# Обновлено: 2026-12-08 07:29:27
+# Обновлено: 2026-12-08 07:31:08
 
 vless://0bfd0641-299b-403a-870c-d486e7c5caa6@45.82.65.240:443?flow=xtls-rprx-vision&security=reality&sni=client-jfs99cgk.flyserv.xyz&fp=firefox&pbk=EBISh6QAVskJ_nvet-Qio9jS2yqxe9de6GMScYlbjhI&sid=226509f017e4c36d#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Naaldwijk%20%7C%20%5BBL%5D
 vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?flow=xtls-rprx-vision&security=reality&sni=aa4de5t.se-p1.hopnode.icu&fp=firefox&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&sid=227f99523234d6c5#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20%C3%84lvsj%C3%B6%20%7C%20%5BBL%5D
@@ -11,9 +11,9 @@ trojan://hspGc8dw1kxtGanSPVoKUJG_JVh5cp@185.229.9.95:443?security=tls&sni=node25
 trojan://O7F9vNndhp@46.173.17.131:443?security=tls&sni=46.173.17.131&alpn=h2&fp=ios
 vless://95265479-f2be-4f87-b3e2-e8aea4bc86b3@80.66.79.148:43000?flow=xtls-rprx-vision&security=reality&sni=80.66.79.148&fp=firefox&pbk=kgsvUC98cSoydtIUB4_TCnJDHZtjGNo2HoSonXmfTDA&sid=07e75086#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
 trojan://hspGc8dw1kxtGanSPVoKUJG_JVh5cp@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=qq
-trojan://hspGc8dw1kxtGanSPVoKUJG_JVh5cp@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=chrome
 trojan://hspGc8dw1kxtGanSPVoKUJG_JVh5cp@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=edge
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=edge#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D%20VK
+trojan://hspGc8dw1kxtGanSPVoKUJG_JVh5cp@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=chrome
 vless://d5b9b669-40f8-4cbb-9920-073e63301391@177.1.189.70:2085?flow=xtls-rprx-vision&security=reality&sni=ams.shelter-vpn.site&fp=firefox&pbk=y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg&sid=19e7c4a5b3d2f841#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Siu%20Sai%20Wan%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://618f55cd-951d-411e-aa0f-ef8adc64930b@9b6f0dt.es17.hopnode.icu:443?security=reality&sni=9b6f0dt.es17.hopnode.icu&pbk=zj0D-D5ss1L0lNjmLWOKzP2VKYtTQsgv9O66MS6njjs&sid=a62377ef6d7fb210&type=tcp&packetEncoding=xudp&encryption=none&fp=ios#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20%5B%2ACIDR%5D
 vless://618f55cd-951d-411e-aa0f-ef8adc64930b@9b6f0dt.es17.hopnode.icu:443?security=reality&sni=9b6f0dt.es17.hopnode.icu&pbk=zj0D-D5ss1L0lNjmLWOKzP2VKYtTQsgv9O66MS6njjs&sid=a62377ef6d7fb210&type=tcp&packetEncoding=xudp&encryption=none&fp=firefox#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20%5B%2ACIDR%5D
