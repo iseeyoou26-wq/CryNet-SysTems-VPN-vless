@@ -1,5 +1,7 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 0
-# Обновлено: 2026-12-08 08:36:12
+# Всего: 3
+# Обновлено: 2026-12-08 09:03:11
 
-# Пока нет рабочих конфигов
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:443?flow=xtls-rprx-vision&security=reality&sni=fi-sn.shelter-vpn.site&fp=firefox&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&sid=fd68f2d46eb72c06#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Riga%20%7C%20%5BBL%5D
+vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?flow=xtls-rprx-vision&security=reality&sni=aa4de5t.se-p1.hopnode.icu&fp=firefox&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&sid=227f99523234d6c5#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20%C3%84lvsj%C3%B6%20%7C%20%5BBL%5D
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@177.1.189.70:2085?flow=xtls-rprx-vision&security=reality&sni=ams.shelter-vpn.site&fp=firefox&pbk=y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg&sid=19e7c4a5b3d2f841#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Siu%20Sai%20Wan%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
