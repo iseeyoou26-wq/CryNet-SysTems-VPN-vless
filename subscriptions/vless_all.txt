@@ -1,5 +1,5 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 1
-# Обновлено: 2026-12-08 14:53:42
+# Обновлено: 2026-12-08 14:54:57
 
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=app.streamru29.net&type=tcp&fp=safari#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D%20VK
