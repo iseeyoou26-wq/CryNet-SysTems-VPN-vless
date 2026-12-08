@@ -1,5 +1,5 @@
 # Подписка #1
 # Всего: 1
-# Обновлено: 2026-12-08 19:13:26
+# Обновлено: 2026-12-08 19:14:18
 
 vless://9f1a8118-6976-435a-8834-b7bb06108e70@185.83.90.70:443?hiddify=1&fp=chrome&sni=play.google.com&security=reality&pbk=XmANqZ3SCleV_Y6_vJzp7OJQKpO5aIoB6hvlnqoFK1o&sid=80f04dae4c5a&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Nuremberg%20%7C%20%5BBL%5D
