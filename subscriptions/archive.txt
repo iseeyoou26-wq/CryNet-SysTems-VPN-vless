@@ -1,6 +1,11 @@
 # АРХИВ
-# Всего: 306
+# Всего: 311
 
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=edge#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=ios#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=android#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&fp=chrome#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HqfCfh6ogR2VybWFueSwgRnJhbmtmdXJ0IGFtIE1haW4gfCBbQkxdIiwiYWRkIjoiMjE2LjEwNi4xODcuMTM3IiwicG9ydCI6IjQ0MyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsImFscG4iOiIiLCJwYXRoIjoiL2xpbmt2d3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJmcCI6IiIsIm5hbWUiOiJERSDwn4ep8J+HqiB8IEBSYXlkaWthbHggfCBFQzNGNTQifQ==
 vmess://eyJhZGQiOiIxNDEuMTkzLjIxMy4yMSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoibWF0cml4LnBob25pY3NpbmRpYS5tb2JpIiwiaWQiOiJiZDY3ZmNkMi1lYzM0LTQwYTYtYWFjNi02NzczMWYyZDcwMTEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvIiwicG9ydCI6Ijg0NDMiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSwgU2luZ2Fwb3JlIChPdXRyYW0pIHwg8J+MkCB8IFtCTF0iLCJzY3kiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic25pIjoibWF0cml4LnBob25pY3NpbmRpYS5tb2JpIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgTmV3IFlvcmsgfCBbQkxdIiwiYWRkIjoiMTY5LjE5Ny4xNDEuMTU5IiwicG9ydCI6IjQ0MyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsImFscG4iOiIiLCJwYXRoIjoiL2xpbmt2d3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJmcCI6IiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBGM0VCMTMifQ==
