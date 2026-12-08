@@ -1,5 +1,11 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 1
-# Обновлено: 2026-12-08 06:56:34
+# Всего: 7
+# Обновлено: 2026-12-08 07:23:28
 
+vless://0bfd0641-299b-403a-870c-d486e7c5caa6@45.82.65.240:443?flow=xtls-rprx-vision&security=reality&sni=client-jfs99cgk.flyserv.xyz&fp=firefox&pbk=EBISh6QAVskJ_nvet-Qio9jS2yqxe9de6GMScYlbjhI&sid=226509f017e4c36d#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Naaldwijk%20%7C%20%5BBL%5D
+vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?flow=xtls-rprx-vision&security=reality&sni=aa4de5t.se-p1.hopnode.icu&fp=firefox&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&sid=227f99523234d6c5#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20%C3%84lvsj%C3%B6%20%7C%20%5BBL%5D
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:443?flow=xtls-rprx-vision&security=reality&sni=fi-sn.shelter-vpn.site&fp=firefox&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&sid=fd68f2d46eb72c06#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Riga%20%7C%20%5BBL%5D
 trojan://O7F9vNndhp@46.173.17.131:443?security=tls&sni=46.173.17.131&alpn=h2&fp=ios
+vless://95265479-f2be-4f87-b3e2-e8aea4bc86b3@80.66.79.148:43000?flow=xtls-rprx-vision&security=reality&sni=80.66.79.148&fp=firefox&pbk=kgsvUC98cSoydtIUB4_TCnJDHZtjGNo2HoSonXmfTDA&sid=07e75086#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@177.1.189.70:2085?flow=xtls-rprx-vision&security=reality&sni=ams.shelter-vpn.site&fp=firefox&pbk=y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg&sid=19e7c4a5b3d2f841#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Siu%20Sai%20Wan%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=/#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%7C%20%5BBL%5D
