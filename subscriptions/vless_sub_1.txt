@@ -1,7 +1,5 @@
 # Подписка #1
-# Всего: 3
-# Обновлено: 2026-12-09 14:31:57
+# Всего: 1
+# Обновлено: 2026-12-09 15:41:18
 
 vless://5156b999-b946-4d6f-a17f-91df2d1101dc@aws-hk.nekocloud.pw:54321?flow=xtls-rprx-vision&fp=ios&pbk=lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs&security=reality&sid=28b45d31&sni=download-porter.hoyoverse.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&security=reality&sid=eb13cdb2a5bce514&sni=swi-mws.msemse.ru&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://06285b43-b428-4512-9e49-715154406d4a@45.8.93.80:443?flow=xtls-rprx-vision&security=reality&sni=st2-sitestorage.msemse.ru&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
