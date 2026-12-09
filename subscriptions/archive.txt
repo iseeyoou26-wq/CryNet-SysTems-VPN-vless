@@ -1,6 +1,7 @@
 # АРХИВ
-# Всего: 768
+# Всего: 769
 
+vless://69c4d58e-b232-4668-97d7-b43d96b739fb@77.83.198.35:443?flow=xtls-rprx-vision&security=reality&sni=6a64d6t.pl5.hopnode.icu&fp=firefox&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&sid=ade1cf236f098397#%F0%9F%87%B3%F0%9F%87%B4%20Norway%2C%20Oslo%20%7C%20%5BBL%5D
 vless://75f04bde-bac5-02bc-badb-94618f26626d@ru.srv.fx-srv.org:8443?type=tcp&security=reality&sni=ru.srv.fx-srv.org&pbk=zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c&sid=cff755b6abaaac41&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
 vless://75f04bde-bac5-02bc-badb-94618f26626d@ru.srv.fx-srv.org:8443?type=tcp&security=reality&sni=ru.srv.fx-srv.org&pbk=zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c&sid=cff755b6abaaac41&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
 vless://75f04bde-bac5-02bc-badb-94618f26626d@ru.srv.fx-srv.org:8443?type=tcp&security=reality&sni=ru.srv.fx-srv.org&pbk=zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c&sid=cff755b6abaaac41&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
