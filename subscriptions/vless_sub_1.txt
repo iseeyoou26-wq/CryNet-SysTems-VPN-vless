@@ -1,5 +1,0 @@
-# Подписка #1
-# Всего: 1
-# Обновлено: 2026-12-09 15:46:27
-
-vless://5156b999-b946-4d6f-a17f-91df2d1101dc@aws-hk.nekocloud.pw:54321?flow=xtls-rprx-vision&fp=ios&pbk=lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs&security=reality&sid=28b45d31&sni=download-porter.hoyoverse.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
