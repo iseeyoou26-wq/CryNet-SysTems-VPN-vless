@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 4
-# Обновлено: 2026-12-10 02:01:00
+# Обновлено: 2026-12-10 02:01:42
 
 vless://3f65c8c2-43e1-4552-89f1-912fa683ad41@80.85.155.172:41449?flow=xtls-rprx-vision&security=reality&sni=www.booking.com&pbk=EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I&sid=e5f60718293a4b5c&fp=edge#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vless://b59b6535-5309-4646-b2ee-b57ed5519c56@crgwntjqdnlmyxnlggbrdnlm.jiedddym.com:43134?flow=xtls-rprx-vision&fp=ios&pbk=Bdup-jn3dG-JRryfGq9zrP-lTbR01BDHSWBlDD-iY1k&security=reality&sid=5f25f58033eb9e24&sni=fastcdn.hoyoverse.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Tait%C5%8D%20City%20%7C%20%5BBL%5D
