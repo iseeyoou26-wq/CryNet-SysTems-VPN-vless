@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 41
-# Обновлено: 2026-12-09 08:59:02
+# Обновлено: 2026-12-09 08:59:41
 
 trojan://1ea586d7-72f7-479f-9307-8e914f64924a@192.144.59.17:62102?alpn=http%2F1.1&security=tls&sni=132.243.186.247&type=tcp&fp=firefox
 vless://5788c099-b46c-470b-b984-11a31a67ac64@217.16.31.193:443?flow=xtls-rprx-vision&security=reality&sni=mxc.mtmajestic.space&pbk=aHFq0S4UJBSUr5it5_mw4JN4sPG6lnHjdYXsWJVVdXk&fp=qq#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20%5B%2ACIDR%5D%20VK
