@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 16
-# Обновлено: 2026-12-09 22:19:34
+# Обновлено: 2026-12-09 22:20:18
 
 vless://06285b43-b428-4512-9e49-715154406d4a@185.126.67.23:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=7OJRfg7ziORdZcaKy-2NwWQ2euoWxi4hFl3buDUW4io&sid=4e9596da6fca2aa2&sni=de.ultrafastcloud.msemse.ru#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Innenstadt%20I%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://2dad0a95-42cd-4c80-8f8f-41b34277afc0@217.69.167.109:43000?flow=xtls-rprx-vision&security=reality&sni=217.69.167.109&fp=firefox&pbk=ZO-6cvZcKAXa-bYkxsn8BK1wYxRl61kSjSLIiF8bYTY&sid=574be2b6#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AC%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
