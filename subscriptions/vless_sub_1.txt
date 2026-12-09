@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 18
-# Обновлено: 2026-12-09 13:12:25
+# Обновлено: 2026-12-09 13:13:04
 
 vless://393dbcb1-e92a-4c9e-af1f-dfab4a7fa71e@5.178.87.63:8583?flow=xtls-rprx-vision&security=reality&sni=rurus.tuchkaspace.top&pbk=7SxI2QPVC608T9WkC1MkaSBUhHi4BSZkyxk20HHx_FA&sid=94a67ce1ea6fec8e&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
 vless://393dbcb1-e92a-4c9e-af1f-dfab4a7fa71e@5.178.87.63:8583?flow=xtls-rprx-vision&security=reality&sni=rurus.tuchkaspace.top&pbk=7SxI2QPVC608T9WkC1MkaSBUhHi4BSZkyxk20HHx_FA&sid=94a67ce1ea6fec8e&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
