@@ -1,5 +1,5 @@
 # Подписка #1
 # Всего: 1
-# Обновлено: 2026-12-10 16:54:10
+# Обновлено: 2026-12-10 16:54:57
 
 vless://050bcb87-8f57-405f-bbd0-005b4db35739@104.171.133.50:2094?security=reality&type=tcp&headerType=&flow=xtls-rprx-vision&path=&host=&sni=ads.x5.ru&fp=firefox&pbk=XspCqymBrN7edgPhJFKivW-bnPFmlbCO5CXCP4leKGo&sid=927507c052769eee#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Riga%20%28Latgales%20priek%C5%A1pils%C4%93ta%29%20%7C%20%5BBL%5D
