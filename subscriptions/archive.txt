@@ -1,6 +1,11 @@
 # АРХИВ
-# Всего: 354
+# Всего: 359
 
+vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=android#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5B%2ACIDR%5D
+vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5B%2ACIDR%5D
+vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5B%2ACIDR%5D
+vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=qq#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B8%F0%9F%87%AA%20%5B%2ACIDR%5D
+vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=safari#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B8%F0%9F%87%AA%20%5B%2ACIDR%5D
 vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?encryption=none&flow=xtls-rprx-vision&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&security=reality&sid=468c24cd9125cb78&sni=park-notes.online&type=tcp&fp=android#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%5B%2ACIDR%5D
 vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?encryption=none&flow=xtls-rprx-vision&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&security=reality&sid=468c24cd9125cb78&sni=park-notes.online&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%5B%2ACIDR%5D
 vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?encryption=none&flow=xtls-rprx-vision&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&security=reality&sid=468c24cd9125cb78&sni=park-notes.online&type=tcp&fp=firefox#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%5B%2ACIDR%5D
