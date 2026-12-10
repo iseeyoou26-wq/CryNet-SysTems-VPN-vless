@@ -1,6 +1,7 @@
 # АРХИВ
-# Всего: 562
+# Всего: 563
 
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?host=sg2.encryzon.com&security=none&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://122153a9-76e6-459e-a41c-415406cd9505@185.178.208.167:443?security=tls&sni=edge-ingest.cyou&type=ws&host=tochkacdn.top&path=%2Fstatic%2Fcollect%2F62da59037c30%2F&fp=android#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
 vless://122153a9-76e6-459e-a41c-415406cd9505@185.178.208.167:443?security=tls&sni=edge-ingest.cyou&type=ws&host=tochkacdn.top&path=%2Fstatic%2Fcollect%2F62da59037c30%2F&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
 vless://122153a9-76e6-459e-a41c-415406cd9505@185.178.208.167:443?security=tls&sni=edge-ingest.cyou&type=ws&host=tochkacdn.top&path=%2Fstatic%2Fcollect%2F62da59037c30%2F&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
