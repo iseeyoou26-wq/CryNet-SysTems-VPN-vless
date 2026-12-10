@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 2
-# Обновлено: 2026-12-11 00:09:13
+# Обновлено: 2026-12-11 00:11:29
 
 vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?host=sg2.encryzon.com&security=none&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com
