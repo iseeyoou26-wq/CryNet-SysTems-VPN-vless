@@ -1,7 +1,7 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 3
-# Обновлено: 2026-12-10 03:17:47
+# Обновлено: 2026-12-10 03:18:41
 
-vless://b59b6535-5309-4646-b2ee-b57ed5519c56@crgwntjqdnlmyxnlggbrdnlm.jiedddym.com:43134?flow=xtls-rprx-vision&fp=ios&pbk=Bdup-jn3dG-JRryfGq9zrP-lTbR01BDHSWBlDD-iY1k&security=reality&sid=5f25f58033eb9e24&sni=fastcdn.hoyoverse.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Tait%C5%8D%20City%20%7C%20%5BBL%5D
-vmess://eyJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYjgzMTM4MWQtNjMyNC00ZDUzLWFkNGYtOGNkYTQ4YjMwODExIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTAwODYiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSwgRXVub3MgfCBbQkxdIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vmess://eyJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiYjgzMTM4MWQtNjMyNC00ZDUzLWFkNGYtOGNkYTQ4YjMwODExIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMDA4NiIsInBzIjoi8J+HuPCfh6wgU2luZ2Fwb3JlLCBFdW5vcyB8IFtCTF0iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwic2N5IjoiYXV0byIsImFscG4iOiIiLCJmcCI6IiJ9
+vmess://eyJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYjgzMTM4MWQtNjMyNC00ZDUzLWFkNGYtOGNkYTQ4YjMwODExIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTAwODYiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSwgRXVub3MgfCBbQkxdIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://b59b6535-5309-4646-b2ee-b57ed5519c56@crgwntjqdnlmyxnlggbrdnlm.jiedddym.com:43134?flow=xtls-rprx-vision&fp=ios&pbk=Bdup-jn3dG-JRryfGq9zrP-lTbR01BDHSWBlDD-iY1k&security=reality&sid=5f25f58033eb9e24&sni=fastcdn.hoyoverse.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Tait%C5%8D%20City%20%7C%20%5BBL%5D
