@@ -1,6 +1,8 @@
 # АРХИВ
-# Всего: 539
+# Всего: 541
 
+vmess://eyJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiYjgzMTM4MWQtNjMyNC00ZDUzLWFkNGYtOGNkYTQ4YjMwODExIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTAwODYiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSwgRXVub3MgfCBbQkxdIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
+vmess://eyJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJpZCI6ImI4MzEzODFkLTYzMjQtNGQ1My1hZDRmLThjZGE0OGIzMDgxMSIsIm5ldCI6InJhdyIsInBvcnQiOiIxMDA4NiIsInBzIjoi8J+HuPCfh6wgU2luZ2Fwb3JlLCBFdW5vcyB8IFtCTF0iLCJzY3kiOiJhdXRvIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJhaWQiOiIwIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
 vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&sni=inetdostup.com&alpn=http%2F1.1&type=ws&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&fp=android#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
 vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&sni=inetdostup.com&alpn=http%2F1.1&type=ws&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
 vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&sni=inetdostup.com&alpn=http%2F1.1&type=ws&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
