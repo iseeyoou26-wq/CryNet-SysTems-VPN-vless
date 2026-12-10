@@ -1,6 +1,15 @@
 # АРХИВ
-# Всего: 551
+# Всего: 560
 
+vless://769d3178-816f-0004-9d07-a2f95688d6ec@185.12.126.178:443?flow=xtls-rprx-vision&security=tls&sni=ruk.mythos-wargame.fun&alpn=http%2F1.1&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B0%F0%9F%87%BF%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D
+vless://769d3178-816f-0004-9d07-a2f95688d6ec@185.12.126.178:443?flow=xtls-rprx-vision&security=tls&sni=ruk.mythos-wargame.fun&alpn=http%2F1.1&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B0%F0%9F%87%BF%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D
+vless://769d3178-816f-0004-9d07-a2f95688d6ec@185.12.126.178:443?flow=xtls-rprx-vision&security=tls&sni=ruk.mythos-wargame.fun&alpn=http%2F1.1&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B0%F0%9F%87%BF%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D
+vless://769d3178-816f-0004-9d07-a2f95688d6ec@185.12.126.178:443?flow=xtls-rprx-vision&security=tls&sni=ruk.mythos-wargame.fun&alpn=http%2F1.1&fp=qq#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B0%F0%9F%87%BF%20%F0%9F%87%B7%F0%9F%87%BA%20%5B%2ACIDR%5D
+vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&sni=inetdostup.com&alpn=http%2F1.1&type=ws&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&fp=android#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
+vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&sni=inetdostup.com&alpn=http%2F1.1&type=ws&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
+vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&sni=inetdostup.com&alpn=http%2F1.1&type=ws&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
+vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&sni=inetdostup.com&alpn=http%2F1.1&type=ws&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
+vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&sni=inetdostup.com&alpn=http%2F1.1&type=ws&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
 vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws&fp=android#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
 vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
 vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
