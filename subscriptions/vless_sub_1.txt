@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 16
-# Обновлено: 2026-12-10 04:31:30
+# Обновлено: 2026-12-10 04:32:19
 
 vless://ee544a6a-3a13-4822-907a-1f48e6d86370@178.18.158.70:43000?flow=xtls-rprx-vision&type=tcp&security=reality&fp=chrome&pbk=SeEHqjSyDNvAQFI4vUBLwqOB2-tXJNVZfJJcZTgDMFg&sid=98303b8f&spx=/#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%AC%20%7C%20%5BBL%5D
 vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@144.31.119.0:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=cJxVAXEwGJq2WGMgSYzVXxBtHO6iPvl9fAfTP2869Sg&sid=29455a3a790acbd0&sni=3mcfn.67resserv67.info#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
