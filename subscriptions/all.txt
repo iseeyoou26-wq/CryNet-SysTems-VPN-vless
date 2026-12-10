@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 2
-# Обновлено: 2026-12-10 15:10:27
+# Обновлено: 2026-12-10 15:11:07
 
 vmess://eyJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJpZCI6ImI4MzEzODFkLTYzMjQtNGQ1My1hZDRmLThjZGE0OGIzMDgxMSIsIm5ldCI6InJhdyIsInBvcnQiOiIxMDA4NiIsInBzIjoi8J+HuPCfh6wgU2luZ2Fwb3JlLCBFdW5vcyB8IFtCTF0iLCJzY3kiOiJhdXRvIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJhaWQiOiIwIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
 vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?host=sg2.encryzon.com&security=none&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
