@@ -1,6 +1,7 @@
 # АРХИВ
-# Всего: 494
+# Всего: 495
 
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HqfCfh6ogR2VybWFueSwgRnJhbmtmdXJ0IGFtIE1haW4gfCBbQkxdIiwiYWRkIjoiMjE2LjEwNi4xODcuMTM3IiwicG9ydCI6IjQ0MyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsInBhdGgiOiIvbGlua3Z3cyIsInRscyI6InRscyIsInNuaSI6ImF2Z29iZWF0Lm9yZyIsImFscG4iOiIiLCJmcCI6IiJ9
 vless://83fa2b85-20ae-4905-ae8d-1f5487918612@104.21.76.177:443?alpn=http/1.1&encryption=none&fp=chrome&host=crazy.nursatkurylys.kz&path=/api/v4/f9853951e81cad0a&security=tls&sni=crazy.nursatkurylys.kz&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5BBL%5D
 vless://83fa2b85-20ae-4905-ae8d-1f5487918612@crazy.nursatkurylys.kz:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=crazy.nursatkurylys.kz&path=%2Fapi%2Fv4%2Ff9853951e81cad0a&security=tls&sni=crazy.nursatkurylys.kz&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5BBL%5D
 vless://83fa2b85-20ae-4905-ae8d-1f5487918612@crazy.nursatkurylys.kz:443?type=ws&security=tls&path=/api/v4/f9853951e81cad0a&sni=crazy.nursatkurylys.kz&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5BBL%5D
