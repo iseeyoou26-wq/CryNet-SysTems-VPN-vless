@@ -1,5 +1,5 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 0
-# Обновлено: 2026-12-10 18:08:08
+# Всего: 1
+# Обновлено: 2026-12-10 19:09:36
 
-# Пока нет рабочих конфигов
+trojan://9ec9f3de-cb43-418e-9377-22e5e404c784@hkff.fzvip1.com:27110/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1
