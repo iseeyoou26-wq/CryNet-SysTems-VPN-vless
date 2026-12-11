@@ -1,6 +1,9 @@
 # АРХИВ
-# Всего: 685
+# Всего: 688
 
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=safari#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B%2ACIDR%5D%20VK
+trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com
+vmess://eyJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJhaWQiOiIwIiwiaWQiOiJiODMxMzgxZC02MzI0LTRkNTMtYWQ0Zi04Y2RhNDhiMzA4MTEiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiMTAwODYiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSwgRXVub3MgfCBbQkxdIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNjeSI6ImF1dG8iLCJ0bHMiOiIiLCJob3N0IjoiIiwicGF0aCI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiJ9
 vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?type=grpc&security=tls&sni=png.createsomepictures.online&mode=gun&serviceName=grpc&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
 vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?type=grpc&security=tls&sni=png.createsomepictures.online&mode=gun&serviceName=grpc&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
 vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?type=grpc&security=tls&sni=png.createsomepictures.online&mode=gun&serviceName=grpc&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
