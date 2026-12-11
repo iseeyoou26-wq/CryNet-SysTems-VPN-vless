@@ -1,8 +1,12 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 4
-# Обновлено: 2026-12-11 06:55:22
+# Всего: 8
+# Обновлено: 2026-12-11 07:28:34
 
+vless://1faed7da-db1b-43e6-a5c6-9d765c230c22@78.40.197.42:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4&security=reality&sid=99b8d353e73e0b27&sni=www.blokker.nl&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+vless://97a7fabf-544e-491a-8a44-65abc024bf6d@89.124.102.4:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=PnSPGw6z-U5BBeCjrIGgeNCxrU-S7wFj4UYkknzPbyc&sid=8668e0654a4b6c93&sni=www.youfone.nl#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?host=sg2.encryzon.com&security=none&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://9ec9f3de-cb43-418e-9377-22e5e404c784@hkff.fzvip1.com:27110/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1
+vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@84.75.64.52:443?security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
 trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com
 vmess://eyJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiYjgzMTM4MWQtNjMyNC00ZDUzLWFkNGYtOGNkYTQ4YjMwODExIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTAwODYiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSwgRXVub3MgfCBbQkxdIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuPCfh6wgU2luZ2Fwb3JlLCBFdW5vcyB8IFtCTF0iLCJhZGQiOiIxOTUuMTMzLjEzNS4yMzgiLCJwb3J0IjoiMTAwODYiLCJpZCI6ImI4MzEzODFkLTYzMjQtNGQ1My1hZDRmLThjZGE0OGIzMDgxMSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiJ9
