@@ -1,5 +1,5 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 0
-# Обновлено: 2026-12-11 15:26:07
+# Всего: 1
+# Обновлено: 2026-12-11 15:29:15
 
-# Пока нет рабочих конфигов
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@129.101.108.166:8443?flow=xtls-rprx-vision&security=reality&sni=se.chick-chirik.com&fp=firefox&pbk=RjRxUMkBaWZPU2GlovSFYV4UdIFhc2LETtVUJVgoVj8&sid=e9eb910e5af883e3#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
