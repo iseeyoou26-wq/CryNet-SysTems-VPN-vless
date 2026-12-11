@@ -1,6 +1,12 @@
 # АРХИВ
-# Всего: 417
+# Всего: 423
 
+vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?type=ws&security=tls&path=%2Fapi%2Fledger%2Fv79-de&sni=ledger79.illustrates.help&fp=android#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
+vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?type=ws&security=tls&path=%2Fapi%2Fledger%2Fv79-de&sni=ledger79.illustrates.help&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
+vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?type=ws&security=tls&path=%2Fapi%2Fledger%2Fv79-de&sni=ledger79.illustrates.help&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
+vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?type=ws&security=tls&path=%2Fapi%2Fledger%2Fv79-de&sni=ledger79.illustrates.help&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
+vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?type=ws&security=tls&path=%2Fapi%2Fledger%2Fv79-de&sni=ledger79.illustrates.help&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
+vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?type=ws&security=tls&path=%2Fapi%2Fledger%2Fv79-de&sni=ledger79.illustrates.help&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@217.199.252.36:8443?security=tls&sni=sub1.wemakecode.ru&type=xhttp&host=sub1.wemakecode.ru&path=%2Fapi%2Fv2%2Ffi-xhttp%2F&mode=auto&fp=android#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@217.199.252.36:8443?security=tls&sni=sub1.wemakecode.ru&type=xhttp&host=sub1.wemakecode.ru&path=%2Fapi%2Fv2%2Ffi-xhttp%2F&mode=auto&fp=chrome#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@217.199.252.36:8443?security=tls&sni=sub1.wemakecode.ru&type=xhttp&host=sub1.wemakecode.ru&path=%2Fapi%2Fv2%2Ffi-xhttp%2F&mode=auto&fp=firefox#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D
