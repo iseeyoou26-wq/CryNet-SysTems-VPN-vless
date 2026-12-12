@@ -1,13 +1,7 @@
 # Подписка #1
-# Всего: 9
-# Обновлено: 2026-12-12 08:20:53
+# Всего: 3
+# Обновлено: 2026-12-12 10:11:33
 
-vless://b4ff2055-e1df-42ac-be03-da1aa96bceb5@pl1.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=pl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%7C%20%5B%2ACIDR%5D%20VK
-vless://070845a9-ab82-4ff3-8392-8eec4634fec8@91.243.82.215:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=profitscheck.com&pbk=vUqDEx0U33StHVKNQz11H_FsuwVmfqwUZlRNv0zmvzY&sid=a7f3c91e2b6d0485&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://070845a9-ab82-4ff3-8392-8eec4634fec8@91.243.82.215:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=profitscheck.com&pbk=vUqDEx0U33StHVKNQz11H_FsuwVmfqwUZlRNv0zmvzY&sid=a7f3c91e2b6d0485&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://070845a9-ab82-4ff3-8392-8eec4634fec8@91.243.82.215:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=profitscheck.com&pbk=vUqDEx0U33StHVKNQz11H_FsuwVmfqwUZlRNv0zmvzY&sid=a7f3c91e2b6d0485&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-vless://070845a9-ab82-4ff3-8392-8eec4634fec8@91.243.82.215:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=profitscheck.com&pbk=vUqDEx0U33StHVKNQz11H_FsuwVmfqwUZlRNv0zmvzY&sid=a7f3c91e2b6d0485&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@15d7fft.nl14.hopnode.icu:443?encryption=none&type=tcp&security=reality&sni=15d7fft.nl14.hopnode.icu&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&sid=c71118d9399fb8c2&fp=firefox#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=ios#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20%5B%2ACIDR%5D%20VK
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=safari#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%5B%2ACIDR%5D%20VK
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=safari#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B%2ACIDR%5D%20VK
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@dgmhuqm87ko3p.cloudfront.net:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dgmhuqm87ko3p.cloudfront.net#%F0%9F%87%B3%F0%9F%87%B4%20Norway%2C%20Oslo%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://dbe33bee-649e-4796-936c-1669e9f7ecda@178.156.135.223:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=s3-wZLokgVei44YRjp4I7Bh85jYAIFmAqdHFfkjf3WY&sid=e912c09a#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Ashburn%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://2647a7d7-a909-44b4-a670-684620df1c3a@d3o03cukaajh88.cloudfront.net:443?encryption=none&security=tls&sni=d3o03cukaajh88.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Montreal%20%28Ville-Marie%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
