@@ -1,5 +1,5 @@
 # Подписка #1
 # Всего: 1
-# Обновлено: 2026-12-12 08:12:56
+# Обновлено: 2026-12-12 08:15:36
 
 vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@15d7fft.nl14.hopnode.icu:443?encryption=none&type=tcp&security=reality&sni=15d7fft.nl14.hopnode.icu&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&sid=c71118d9399fb8c2&fp=firefox#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D
