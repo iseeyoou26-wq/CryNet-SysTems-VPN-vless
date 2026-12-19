@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 18
-# Обновлено: 2026-12-19 04:29:46
+# Обновлено: 2026-12-19 04:30:22
 
 vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@178.217.98.139:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&pbk=1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0&sid=4aedd39bbafa2957&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
 vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?encryption=none&security=tls&sni=d1qgbph83a8fw2.cloudfront.net&type=ws&host=d1qgbph83a8fw2.cloudfront.net&path=%2F&insecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%AA%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20%5BBL%5D
