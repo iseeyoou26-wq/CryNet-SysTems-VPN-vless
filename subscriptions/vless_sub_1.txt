@@ -1,9 +1,5 @@
 # Подписка #1
-# Всего: 5
-# Обновлено: 2026-12-19 19:51:58
+# Всего: 1
+# Обновлено: 2026-12-19 20:56:03
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.182.81:19999
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@68.67.199.34:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
-vless://abd9ef33-6029-4652-a480-e39141d9ee8c@48.102.252.190:8445?security=tls&sni=48.102.252.190&type=ws&path=%2F7kE_O66qP4Wns2vbTGWxfA#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Atlanta%20%28Midtown%20Atlanta%29%20%7C%20%5BBL%5D
-vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgU3QgTG91aXMgKERvd250b3duKSB8IFtCTF0iLCJhZGQiOiIxNzIuNjQuODAuMSIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJhbHBuIjoiIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJwYXRoIjoiL2xNbnNaVU40LyIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImZwIjoiIn0=
-vless://149da257-b662-4e03-b8a7-675e147ea562@48.102.252.190:8446?security=tls&sni=48.102.252.190&type=ws&path=%2F6DYb9-F5q2C0c8kATyj5cw#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+vmess://eyJ2IjoiMiIsInBzIjoi8J+MkCBBbnljYXN0LUlQIHwg8J+HqfCfh6og8J+HsPCfh7cgfCBbQkxdIiwiYWRkIjoiNjIuNjAuMjE3LjE3OSIsInBvcnQiOiI3Nzc3IiwiaWQiOiIyNzg0ODczOS03ZTYyLTQxMzgtOWZkMy05MzhhNjM5NjRiNmIiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiNjIuNjAuMjE3LjE3OSIsInBhdGgiOiIvUTYxc1MxN0REZW95UElwVDhoZXpSam5IeFhlUW9iYmZpdXVvbE9ZIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
