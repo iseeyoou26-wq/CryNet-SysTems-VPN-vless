@@ -1,6 +1,24 @@
 # АРХИВ
-# Всего: 797
+# Всего: 815
 
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
 vless://3a1555fc-4dca-4e00-843d-c43c506246de@189.74.118.12:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=android#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%7C%20%5B%2ACIDR%5D
 vless://3a1555fc-4dca-4e00-843d-c43c506246de@189.74.118.12:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=firefox#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%7C%20%5B%2ACIDR%5D
 vless://3a1555fc-4dca-4e00-843d-c43c506246de@189.74.118.12:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=qq#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%7C%20%5B%2ACIDR%5D
