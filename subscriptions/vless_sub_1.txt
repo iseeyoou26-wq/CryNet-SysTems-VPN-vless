@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 13
-# Обновлено: 2026-12-19 05:47:34
+# Обновлено: 2026-12-19 05:49:26
 
 vless://2936ca07-c538-4385-8798-3947b57e3a47@54.192.137.60:443?security=tls&type=ws&path=%2F&host=d14jyezfrcyf60.cloudfront.net&sni=d14jyezfrcyf60.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@194.58.71.127:3746?flow=xtls-rprx-vision&security=reality&sni=e1.vertexcdn.top&fp=edge&pbk=1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0&sid=4aedd39bbafa2957#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
