@@ -1,5 +1,5 @@
 # Подписка #1
 # Всего: 1
-# Обновлено: 2026-12-19 21:10:05
+# Обновлено: 2026-12-19 21:10:43
 
 vmess://eyJ2IjoiMiIsInBzIjoi8J+MkCBBbnljYXN0LUlQIHwg8J+HqfCfh6og8J+HsPCfh7cgfCBbQkxdIiwiYWRkIjoiNjIuNjAuMjE3LjE3OSIsInBvcnQiOiI3Nzc3IiwiaWQiOiIyNzg0ODczOS03ZTYyLTQxMzgtOWZkMy05MzhhNjM5NjRiNmIiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiNjIuNjAuMjE3LjE3OSIsInBhdGgiOiIvUTYxc1MxN0REZW95UElwVDhoZXpSam5IeFhlUW9iYmZpdXVvbE9ZIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
