@@ -1,12 +1,12 @@
 # Подписка #1
 # Всего: 14
-# Обновлено: 2026-12-19 03:04:49
+# Обновлено: 2026-12-19 03:06:44
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@174.140.226.228:45341
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@wiki.funnyzauber.monster:45341
+vless://dc571cee-1dc3-48ba-8290-6a726bbdd4e1@81.94.159.238:443?flow=xtls-rprx-vision&security=reality&sni=www.avtoservisvolga.ru&pbk=VOX_ZIkSU2ZJncFuhMEOn91lb8tvNCGqoTzG7gxaCmk&sid=5e231ee4878b904c&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vless://dc571cee-1dc3-48ba-8290-6a726bbdd4e1@81.94.159.238:443?flow=xtls-rprx-vision&security=reality&sni=www.avtoservisvolga.ru&pbk=VOX_ZIkSU2ZJncFuhMEOn91lb8tvNCGqoTzG7gxaCmk&sid=5e231ee4878b904c&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vless://dc571cee-1dc3-48ba-8290-6a726bbdd4e1@81.94.159.238:443?flow=xtls-rprx-vision&security=reality&sni=www.avtoservisvolga.ru&pbk=VOX_ZIkSU2ZJncFuhMEOn91lb8tvNCGqoTzG7gxaCmk&sid=5e231ee4878b904c&fp=safari#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://dc571cee-1dc3-48ba-8290-6a726bbdd4e1@81.94.159.238:443?flow=xtls-rprx-vision&security=reality&sni=www.avtoservisvolga.ru&pbk=VOX_ZIkSU2ZJncFuhMEOn91lb8tvNCGqoTzG7gxaCmk&sid=5e231ee4878b904c&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@174.140.226.228:45341
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@wiki.funnyzauber.monster:45341
 vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.85.105:3746?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=e2.vertexcdn.top&fp=edge&pbk=tEU95hN5fvUkDEsKftRWPLfPzK7S-czcVCop4rXcEV8&sid=ac41111075a551c2#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.85.105:3746?type=tcp&security=reality&sni=e2.vertexcdn.top&pbk=tEU95hN5fvUkDEsKftRWPLfPzK7S-czcVCop4rXcEV8&sid=ac41111075a551c2&flow=xtls-rprx-vision&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
 vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.85.105:3746?type=tcp&security=reality&sni=e2.vertexcdn.top&pbk=tEU95hN5fvUkDEsKftRWPLfPzK7S-czcVCop4rXcEV8&sid=ac41111075a551c2&flow=xtls-rprx-vision&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
