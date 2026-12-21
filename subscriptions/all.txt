@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 2
-# Обновлено: 2026-12-22 01:09:14
+# Обновлено: 2026-12-22 01:10:49
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.72:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.72:19999?udp=1
