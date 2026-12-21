@@ -1,6 +1,6 @@
 # Подписка #1
-# Всего: 21
-# Обновлено: 2026-12-21 23:43:40
+# Всего: 22
+# Обновлено: 2026-12-21 23:44:40
 
 vless://00b71923-b5a2-491f-a101-a5f36e88338e@189.74.117.39:443?flow=xtls-rprx-vision&security=reality&sni=apiv2.navorel.my&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
 vless://00b71923-b5a2-491f-a101-a5f36e88338e@189.74.117.39:443?flow=xtls-rprx-vision&security=reality&sni=apiv2.navorel.my&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
@@ -23,3 +23,4 @@ vless://00b71923-b5a2-491f-a101-a5f36e88338e@45.128.131.22:443?flow=xtls-rprx-vi
 vless://00b71923-b5a2-491f-a101-a5f36e88338e@45.128.131.22:443?flow=xtls-rprx-vision&security=reality&sni=potomacgrid.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.72:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.72:19999
+vless://f1ebbe79-99d3-4415-b897-a37258b99a50@89.208.216.136:443?flow=xtls-rprx-vision&security=reality&sni=eh.vk.com&pbk=X_-JKu_ogAklZ-TJW8lvwL-ZYFElVRTSqPfiIgiYRF0&sid=d26923a86ceced16&fp=safari#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%B9%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5B%2ACIDR%5D%20VK
