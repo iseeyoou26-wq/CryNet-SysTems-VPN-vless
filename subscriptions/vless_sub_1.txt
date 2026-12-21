@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 5
-# Обновлено: 2026-12-21 20:51:58
+# Обновлено: 2026-12-21 20:52:37
 
 vless://2c6a3a26-6971-4011-8f09-3caa3338d775@185.244.163.19:443?flow=xtls-rprx-vision&security=reality&sni=assets-ss-4.worlds-aii-agents.com&pbk=3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc&sid=1cbed99e4d3aec06&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
 vless://2c6a3a26-6971-4011-8f09-3caa3338d775@185.244.163.19:443?flow=xtls-rprx-vision&security=reality&sni=assets-ss-4.worlds-aii-agents.com&pbk=3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc&sid=1cbed99e4d3aec06&fp=randomized#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
