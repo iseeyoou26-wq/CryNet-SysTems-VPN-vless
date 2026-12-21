@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 29
-# Обновлено: 2026-12-21 05:56:14
+# Обновлено: 2026-12-21 05:56:53
 
 vless://385c9c11-444a-4c71-bc6e-a0de545732a7@189.74.117.40:443?flow=xtls-rprx-vision&security=reality&sni=apiv2.navorel.my&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=safari#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
 vless://b2c550b1-fef0-4d8f-875b-3626815fb1f5@189.74.117.40:443?flow=xtls-rprx-vision&security=reality&sni=apiv2.navorel.my&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
