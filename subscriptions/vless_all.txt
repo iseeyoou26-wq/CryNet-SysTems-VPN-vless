@@ -1,10 +1,5 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 6
-# Обновлено: 2026-12-21 22:19:02
+# Всего: 0
+# Обновлено: 2026-12-21 23:30:26
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.72:19999?udp=1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.72:19999
-vless://2c6a3a26-6971-4011-8f09-3caa3338d775@app-twr-4.worlds-aii-agents.com:443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&sni=assets-twr-4.worlds-aii-agents.com&pbk=D_M3vzCSWHXEYJULxRRCq8XLJudDwrqj47wUf0OBXww&sid=88ac2a9b5313694e&allowInsecure=1&fp=edge#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%5B%2ACIDR%5D
-vless://2c6a3a26-6971-4011-8f09-3caa3338d775@app-twr-4.worlds-aii-agents.com:443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&sni=assets-twr-4.worlds-aii-agents.com&pbk=D_M3vzCSWHXEYJULxRRCq8XLJudDwrqj47wUf0OBXww&sid=88ac2a9b5313694e&allowInsecure=1&fp=randomized#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%5B%2ACIDR%5D
-vless://2c6a3a26-6971-4011-8f09-3caa3338d775@app-twr-4.worlds-aii-agents.com:443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&sni=assets-twr-4.worlds-aii-agents.com&pbk=D_M3vzCSWHXEYJULxRRCq8XLJudDwrqj47wUf0OBXww&sid=88ac2a9b5313694e&allowInsecure=1&fp=firefox#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%5B%2ACIDR%5D
-vless://2c6a3a26-6971-4011-8f09-3caa3338d775@app-twr-4.worlds-aii-agents.com:443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&sni=assets-twr-4.worlds-aii-agents.com&pbk=D_M3vzCSWHXEYJULxRRCq8XLJudDwrqj47wUf0OBXww&sid=88ac2a9b5313694e&allowInsecure=1&fp=qq#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%5B%2ACIDR%5D
+# Пока нет рабочих конфигов
