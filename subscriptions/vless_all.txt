@@ -1,7 +1,8 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 18
-# Обновлено: 2026-12-23 09:27:06
+# Всего: 19
+# Обновлено: 2026-12-23 10:10:36
 
+vless://60d5c690-3a9a-4528-8ab4-d8aba0fa55fd@31.77.156.166:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=haha.pashalloh.org&pbk=Ve9Ez5dzThTcOvXxeQlVC6MzHXgWImDJzFEp8wxAsEA&sid=e3d3f391&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.108:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.153:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.63:19999
