@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 19
-# Обновлено: 2026-12-23 17:43:58
+# Всего: 20
+# Обновлено: 2026-12-23 17:46:48
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.207:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.18:19999
@@ -21,3 +21,4 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.122.186.63:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.99:19999
 vless://60d5c690-3a9a-4528-8ab4-d8aba0fa55fd@31.77.156.166:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=haha.pashalloh.org&pbk=Ve9Ez5dzThTcOvXxeQlVC6MzHXgWImDJzFEp8wxAsEA&sid=e3d3f391&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgTG9zIEFuZ2VsZXMgfCBbQkxdIiwiYWRkIjoiMjE2LjE2Ny40Ni45IiwicG9ydCI6IjUyMDgwIiwiaWQiOiJlYmRjZjM1Ny0zYmM3LTQ1NDgtODA1MS0wMjY2MjY2NjVhMmYiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii9RUXF1bi03Mzc4MDU0NDMiLCJ0eXBlIjoibm9uZSIsInRscyI6IiIsImhvc3QiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
