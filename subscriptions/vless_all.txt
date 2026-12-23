@@ -1,8 +1,14 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 18
-# Обновлено: 2026-12-23 07:31:02
+# Всего: 24
+# Обновлено: 2026-12-23 08:14:23
 
+vless://982c9326-9f29-4304-9c52-3e7f89113ed1@141.193.213.21:2083?encryption=none&fp=chrome&host=K56661XBluFOAyumm.0mJtRGOAxO.woRkerS.dEv&path=%2F&pcs=6BBDAFBED0CD18023AAC69659A29DD5B366D5C0916A0500B192DD08E976901CB&security=tls&sni=K56661XBluFOAyumm.0mJtRGOAxO.woRkerS.dEv&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.108:19999
+vless://60d5c690-3a9a-4528-8ab4-d8aba0fa55fd@31.77.156.166:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=haha.pashalloh.org&pbk=Ve9Ez5dzThTcOvXxeQlVC6MzHXgWImDJzFEp8wxAsEA&sid=e3d3f391&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?type=ws&security=tls&path=/Cpanel/logs/api/key65456454564&sni=dh4vwwgmsx80v.cloudfront.net&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?path=/Cpanel/logs/api/key65456454564&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dh4vwwgmsx80v.cloudfront.net#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?path=%2FCpanel%2Flogs%2Fapi%2Fkey65456454564&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=dh4vwwgmsx80v.cloudfront.net#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?security=tls&encryption=none&fp=360&type=ws&sni=dh4vwwgmsx80v.cloudfront.net&host=dh4vwwgmsx80v.cloudfront.net&path=%2FCpanel%2Flogs%2Fapi%2Fkey65456454564&alpn=http%2F1.1#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.18:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.153:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.63:19999
