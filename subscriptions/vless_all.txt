@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 28
-# Обновлено: 2026-12-24 12:10:22
+# Обновлено: 2026-12-24 12:13:11
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.153:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.198:19999?udp=1
@@ -11,9 +11,9 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.54:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.252.128.18:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.182.99:19999?udp=1
-vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@13.249.26.106:443?alpn=http/1.1&insecure=0&host=dh4vwwgmsx80v.cloudfront.net&fp=360&path=/Cpanel/logs/api/key65456454564&encryption=none&security=tls&sni=dh4vwwgmsx80v.cloudfront.net&allowInsecure=0&type=ws#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.201.9:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.54:19999
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@13.249.26.106:443?alpn=http/1.1&insecure=0&host=dh4vwwgmsx80v.cloudfront.net&fp=360&path=/Cpanel/logs/api/key65456454564&encryption=none&security=tls&sni=dh4vwwgmsx80v.cloudfront.net&allowInsecure=0&type=ws#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.207:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.99:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.153:19999?udp=1
@@ -24,8 +24,8 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.252.128.18:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.90:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.117:19999?udp=1
-vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@108.138.245.120:443?alpn=http/1.1&insecure=0&host=dh4vwwgmsx80v.cloudfront.net&fp=360&path=/Cpanel/logs/api/key65456454564&encryption=none&security=tls&sni=dh4vwwgmsx80v.cloudfront.net&allowInsecure=0&type=ws#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@108.138.245.49:443?alpn=http/1.1&insecure=0&host=dh4vwwgmsx80v.cloudfront.net&fp=360&path=/Cpanel/logs/api/key65456454564&encryption=none&security=tls&sni=dh4vwwgmsx80v.cloudfront.net&allowInsecure=0&type=ws#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@108.138.245.120:443?alpn=http/1.1&insecure=0&host=dh4vwwgmsx80v.cloudfront.net&fp=360&path=/Cpanel/logs/api/key65456454564&encryption=none&security=tls&sni=dh4vwwgmsx80v.cloudfront.net&allowInsecure=0&type=ws#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.117:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.63:19999
