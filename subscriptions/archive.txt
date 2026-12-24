@@ -1,6 +1,7 @@
 # АРХИВ
-# Всего: 172
+# Всего: 173
 
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MkNJNVl1MGpuZ3AyVDRXZHlvNE0rRW5PYk1KZmM4M0dIeUowcllDVlA1UT06Q3JMa0pFOFhrWlFOejMvd0o0MGd4M0wvUVc5V3lEdURuamI3c1M0MXdzYz0@5.230.172.235:2322
 trojan://FK2sTEXzZ1KwLBVtxS7vbKSnXAVpgrxd@144.31.129.202:443?security=tls&sni=144.31.129.202&fp=firefox#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%2C%20Minsk%20%7C%20%5BBL%5D
 trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@103.98.215.134:443?type=tcp&security=tls&sni=to.freeguard.org&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D
 trojan://9fee1c7e-4392-4ae2-8366-32b113b80c8b@hk3.wuotanz.xyz:443/?type=ws&security=tls&sni=hk3.wuotanz.xyz&allowInsecure=1&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
