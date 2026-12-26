@@ -1,6 +1,6 @@
 # Подписка #1
-# Всего: 53
-# Обновлено: 2026-12-26 05:40:25
+# Всего: 54
+# Обновлено: 2026-12-26 05:41:22
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3VkxlR0pOZkRYd3FRZmxMQ1NyeXEy@rucr.zanity.net:41697
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.hubspot.com:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
@@ -53,5 +53,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.9:19999?udp=1
 vless://54a84681-99f5-4cff-b42a-832746b0877d@quasarzone.com:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=none&alpn=http%2F1.1&sni=xx.jimobenpao.com&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@79.182.72.202:443?encryption=none&type=tcp&security=reality&sni=ea3933t.ee5.tidalnest.shop&fp=firefox&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&sid=8bb8b79f1b956c75#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%7C%20%5BBL%5D
+vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgU3QgTG91aXMgKERvd250b3duKSB8IFtCTF0iLCJhZGQiOiIxNzIuNjQuODAuMSIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJhbHBuIjoiIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJwYXRoIjoiL2xNbnNaVU40LyIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImZwIjoiIn0=
 vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&path=%2F&host=uk.safebridge.ir&security=tls&sni=uk.safebridge.ir&fp=firefox&alpn=http%2F1.1&encryption=none#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
