@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 56
-# Обновлено: 2026-12-27 01:32:43
+# Обновлено: 2026-12-27 01:33:20
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999
 vless://eb61cd28-3131-412d-9948-68c79f178815@177.3.214.49:443?flow=xtls-rprx-vision&security=reality&sni=idjb.pashalloh.org&fp=firefox&pbk=2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY&sid=da4d87fa#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
