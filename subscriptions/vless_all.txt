@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 55
-# Обновлено: 2026-12-26 13:00:46
+# Обновлено: 2026-12-26 13:01:23
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.92:19999
 vless://6e625826-8d8e-41d5-b661-159db01fc30c@198.105.112.30:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=f40f9a1f47ea4429&pbk=J-YB9xKOF8dI1qha6Hyjpm9XUOcxb87RqGlqncgy3zU&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Eindhoven%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
