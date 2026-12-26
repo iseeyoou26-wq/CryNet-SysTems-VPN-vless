@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 58
-# Обновлено: 2026-12-26 04:24:14
+# Обновлено: 2026-12-26 04:25:17
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3VkxlR0pOZkRYd3FRZmxMQ1NyeXEy@rucr.zanity.net:41697
 vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=qq#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B4%20%7C%20%5B%2ACIDR%5D%20VK
