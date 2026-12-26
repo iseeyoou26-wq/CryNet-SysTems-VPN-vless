@@ -1,6 +1,11 @@
 # АРХИВ
-# Всего: 423
+# Всего: 428
 
+vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7AgSG9uZyBLb25nLCBMYXUgRmF1IFNoYW4gfCBbQkxdIiwiYWRkIjoiODcuMjI5LjQ4LjE3IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwiaG9zdCI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJ0eXBlIjoibm9uZSIsInBhdGgiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgQ2hpY2FnbyB8IPCfjJAgfCBbQkxdIiwiYWRkIjoiMTA0LjI2LjAuMSIsInBvcnQiOiI0NDMiLCJpZCI6IjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsInNuaSI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJwYXRoIjoiL3dzIiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJhbHBuIjoiIiwiZnAiOiIifQ==
 vmess://eyJhZGQiOiIxMDQuMjEuODAuMTgwIiwicG9ydCI6IjQ0MyIsImlkIjoiMGNmNmQ5NzAtM2YxZC00YWFlLWE5ODktOTJhOGY3NmFlM2RiIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInYiOiIyIiwicHMiOiLwn4e68J+HuCBVbml0ZWQgU3RhdGVzLCBDaGljYWdvIHwg8J+MkCB8IFtCTF0iLCJob3N0Ijoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsInBhdGgiOiIvd3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwidHlwZSI6Im5vbmUiLCJzZXJ2ZXJQb3J0IjowLCJuYXRpb24iOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
