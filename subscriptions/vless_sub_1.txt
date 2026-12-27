@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 53
-# Обновлено: 2026-12-27 11:38:29
+# Обновлено: 2026-12-27 11:39:16
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.81:19999
 vless://c1ad2dde-a10b-408c-a099-b0d6c4f8e1e2@3.164.159.113:443?security=tls&type=ws&path=%2F&host=d14jyezfrcyf60.cloudfront.net&sni=d14jyezfrcyf60.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
