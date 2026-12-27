@@ -1,15 +1,15 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 65
-# Обновлено: 2026-12-27 05:23:28
+# Обновлено: 2026-12-27 05:24:32
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.92:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.92:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.81:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.27:19999
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
 vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
 vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
 vless://54a84681-99f5-4cff-b42a-832746b0877d@cu.877774.xyz:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@blog.cloudflare.com:443?alpn=http/1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%B9%F0%9F%87%BC%20%7C%20%5BBL%5D
