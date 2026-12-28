@@ -1,6 +1,6 @@
 # Подписка #1
-# Всего: 60
-# Обновлено: 2026-12-28 05:06:51
+# Всего: 62
+# Обновлено: 2026-12-28 05:09:42
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.125.9:19999
@@ -13,6 +13,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.110:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.92:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.110:19999?udp=1
+vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@captions.cdnvideostatic.com:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=2f49bccf11150ef2&sni=captions.cdnvideostatic.com#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Wroclaw%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?type=ws&security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.hltv.org:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=none&alpn=http%2F1.1&sni=xx.jimobenpao.com&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
@@ -58,6 +59,7 @@ vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?encryption=none&s
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=edge&type=ws&host=xx.jimobenpao.com&path=%2F&alpn=http%2F1.1#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?type=ws&security=tls&fp=chrome&sni=xx.jimobenpao.com&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vmess://eyJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgU3QgTG91aXMgKERvd250b3duKSB8IFtCTF0iLCJhZGQiOiIxNzIuNjQuODAuMSIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MifQ==
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&fp=edge&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk@iikk.j7qe.47mb.a.rros.cc:9444?security=tls&sni=iikk.j7qe.47mb.a.rros.cc&insecure=1&allowInsecure=1&fp=chrome&type=tcp#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2C%20Taipei%20%7C%20%5BBL%5D
 vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&security=tls&fp=firefox&sni=uk.safebridge.ir&host=uk.safebridge.ir#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
 vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&path=%2F&host=uk.safebridge.ir&security=tls&sni=uk.safebridge.ir&fp=firefox&alpn=http%2F1.1&encryption=none#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
