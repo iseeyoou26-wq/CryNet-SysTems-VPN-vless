@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 80
-# Обновлено: 2026-12-28 09:26:33
+# Всего: 112
+# Обновлено: 2026-12-28 09:28:10
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.125.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
@@ -15,15 +15,43 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.83.209.81:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.92:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.110:19999?udp=1
+vless://de919621-6630-41fa-b881-6509eba4854d@186.246.48.66:24419?flow=xtls-rprx-vision&security=tls&sni=ru-royale-2.eurocast.work&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vless://22424ee2-6fe3-42ca-9749-6d4c5a8acc82@tn1r.eu.cc:443?encryption=none&security=tls&type=ws&host=tn1r.eu.cc&path=%2Fid-pusat&sni=tn1r.eu.cc&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 vless://7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa@de2.lalibobi.online:443?security=reality&pbk=TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE&sid=569eb4ca6edbd45f&fp=firefox&sni=rheinmode.rtxownerez.com&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Berlin%20%7C%20%5BBL%5D
 vless://7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa@157.173.16.220:443?flow=xtls-rprx-vision&security=reality&sni=rheinmode.rtxownerez.com&fp=firefox&pbk=TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE&sid=569eb4ca6edbd45f#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Berlin%20%7C%20%5BBL%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@185.72.145.238:23878?flow=xtls-rprx-vision&security=tls&sni=ru-royale-4.eurocast.work&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vless://22424ee2-6fe3-42ca-9749-6d4c5a8acc82@tn1r.eu.cc:443?host=tn1r.eu.cc&path=%2Fid-pusat&security=tls&sni=tn1r.eu.cc&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@186.246.48.66:24419?flow=xtls-rprx-vision&security=tls&sni=ru-royale-2.eurocast.work&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@185.72.145.238:23878?flow=xtls-rprx-vision&security=tls&sni=ru-royale-4.eurocast.work&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@186.246.48.66:24419?flow=xtls-rprx-vision&security=tls&sni=ru-royale-2.eurocast.work&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://3f967547-0f50-427f-8721-6c84e1428398@185.246.116.204:443?flow=xtls-rprx-vision&security=reality&sni=api.video-host-mos.ru&pbk=cPtE8trXvg60aAFzD1b6UE9UDOF1eTdDOdSjo2qcNUE&sid=10d4504600c14ad3&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D
+vless://3f967547-0f50-427f-8721-6c84e1428398@194.58.92.11:443?flow=xtls-rprx-vision&security=reality&sni=api.movie-hunter.ru&pbk=OWLF8LGVVucSu0_829EFn6O9kEr64O892mtdmPIRPAo&sid=5789b3121684657e&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@186.246.48.66:24444?flow=xtls-rprx-vision&security=tls&sni=nc152.astrav1.online&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
 vless://22424ee2-6fe3-42ca-9749-6d4c5a8acc82@tn1r.eu.cc:443?type=ws&security=tls&path=/id-pusat&sni=tn1r.eu.cc&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
+vless://3f967547-0f50-427f-8721-6c84e1428398@194.58.92.11:443?flow=xtls-rprx-vision&security=reality&sni=api.movie-hunter.ru&pbk=OWLF8LGVVucSu0_829EFn6O9kEr64O892mtdmPIRPAo&sid=5789b3121684657e&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D
 vless://05522c21-2c05-47eb-824c-75aaa8f2b718@85.192.31.110:11443?flow=xtls-rprx-vision&security=reality&sni=library.noralvio.com&fp=firefox&pbk=7DOi-_7P7m5erGRiVxongHUSDAUh8cV5xTRJEzWMSX0&sid=c51cb1633e08f229#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@186.246.48.66:24443?security=tls&sni=nc152.astrav1.online&type=ws&path=%2Fassets%2Fchunk%2Fde7Q6fHv3qWA29&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@186.246.48.66:24443?security=tls&sni=nc152.astrav1.online&type=ws&path=%2Fassets%2Fchunk%2Fde7Q6fHv3qWA29&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@87.239.111.244:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://de919621-6630-41fa-b881-6509eba4854d@186.246.48.66:24443?security=tls&sni=nc152.astrav1.online&type=ws&path=%2Fassets%2Fchunk%2Fde7Q6fHv3qWA29&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://3f967547-0f50-427f-8721-6c84e1428398@185.130.114.59:443?flow=xtls-rprx-vision&security=reality&sni=dorodo.ru&pbk=g4CnlDDpfVQF1n-cjBDLnufHCdZtYKQxWve4hXoqx38&sid=19bfe0e9bd4b8a01&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@87.239.111.244:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@87.239.111.244:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.124.9:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.110:19999
+vless://de919621-6630-41fa-b881-6509eba4854d@186.246.48.66:24444?flow=xtls-rprx-vision&security=tls&sni=nc152.astrav1.online&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://3f967547-0f50-427f-8721-6c84e1428398@129.101.93.178:443?flow=xtls-rprx-vision&security=reality&sni=api.red-mos.ru&pbk=o7NYW4hcX1fux81J4mHg_9IaL7Bo28bAmvx75sAK1zI&sid=a9f419d984f98078&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@185.72.144.141:26060?flow=xtls-rprx-vision&security=tls&sni=ru-royale-1.eurocast.work&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@185.72.144.141:26060?flow=xtls-rprx-vision&security=tls&sni=ru-royale-1.eurocast.work&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.92:19999?udp=1
+vless://3f967547-0f50-427f-8721-6c84e1428398@185.246.116.204:443?flow=xtls-rprx-vision&security=reality&sni=api.video-host-mos.ru&pbk=cPtE8trXvg60aAFzD1b6UE9UDOF1eTdDOdSjo2qcNUE&sid=10d4504600c14ad3&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D
+vless://3f967547-0f50-427f-8721-6c84e1428398@185.130.114.59:443?flow=xtls-rprx-vision&security=reality&sni=dorodo.ru&pbk=g4CnlDDpfVQF1n-cjBDLnufHCdZtYKQxWve4hXoqx38&sid=19bfe0e9bd4b8a01&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
+vless://3f967547-0f50-427f-8721-6c84e1428398@194.58.92.11:443?flow=xtls-rprx-vision&security=reality&sni=api.movie-hunter.ru&pbk=OWLF8LGVVucSu0_829EFn6O9kEr64O892mtdmPIRPAo&sid=5789b3121684657e&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@185.72.144.141:24443?security=tls&sni=nc152.astrav1.online&type=ws&path=%2Fassets%2Fchunk%2Fde7Q6fHv3qWA29&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@185.72.144.141:24443?security=tls&sni=nc152.astrav1.online&type=ws&path=%2Fassets%2Fchunk%2Fde7Q6fHv3qWA29&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://3f967547-0f50-427f-8721-6c84e1428398@129.101.93.178:443?flow=xtls-rprx-vision&security=reality&sni=api.red-mos.ru&pbk=o7NYW4hcX1fux81J4mHg_9IaL7Bo28bAmvx75sAK1zI&sid=a9f419d984f98078&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@185.72.144.141:24443?security=tls&sni=nc152.astrav1.online&type=ws&path=%2Fassets%2Fchunk%2Fde7Q6fHv3qWA29&fp=android#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://de919621-6630-41fa-b881-6509eba4854d@185.72.144.141:26060?flow=xtls-rprx-vision&security=tls&sni=ru-royale-1.eurocast.work&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.72:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.198:19999
@@ -34,10 +62,12 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.72:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.180:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.182.72:19999?udp=1
+vless://3f967547-0f50-427f-8721-6c84e1428398@91.229.9.243:443?flow=xtls-rprx-vision&security=reality&sni=dorodo.ru&pbk=g4CnlDDpfVQF1n-cjBDLnufHCdZtYKQxWve4hXoqx38&sid=19bfe0e9bd4b8a01&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?type=ws&security=tls&fp=edge&sni=xx.jimobenpao.com&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%B9%F0%9F%87%BC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.144:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.99:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.252.128.18:19999?udp=1
+vless://3f967547-0f50-427f-8721-6c84e1428398@91.229.9.243:443?flow=xtls-rprx-vision&security=reality&sni=dorodo.ru&pbk=g4CnlDDpfVQF1n-cjBDLnufHCdZtYKQxWve4hXoqx38&sid=19bfe0e9bd4b8a01&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.117:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.135:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.117:19999
@@ -47,6 +77,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.144:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.90:19999
 vless://8e8aed49-cd8c-4673-9673-28f274a1f861@144.225.240.88:443?flow=xtls-rprx-vision&security=reality&sni=usa.bunakov.site&fp=firefox&pbk=eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4&sid=a1b2c3d4e5f6#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
+vless://3f967547-0f50-427f-8721-6c84e1428398@91.229.9.243:443?flow=xtls-rprx-vision&security=reality&sni=dorodo.ru&pbk=g4CnlDDpfVQF1n-cjBDLnufHCdZtYKQxWve4hXoqx38&sid=19bfe0e9bd4b8a01&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.252.128.36:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.201.9:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.252.128.36:19999
@@ -61,6 +92,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7AgSG9uZyBLb25nLCBLb3dsb29uIEJheSB8IFtCTF0iLCJhZGQiOiIxMDMuMjI1LjIyLjU0IiwicG9ydCI6IjU2NzgwIiwiaWQiOiIxN2U0MmE1MC1kZWJlLTQ2MWQtOTFlYS0wZmNhM2I5OWZiOWYiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0Ijoid3d3LmJpbmcuY29tIiwicGF0aCI6Ii8xN2U0MmE1MC1kZWJlLTQ2MWQtOTFlYS0wZmNhM2I5OWZiOWYtdm0iLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7AgSG9uZyBLb25nLCBIb25nIEtvbmcgfCBbQkxdIiwiYWRkIjoiNDUuMTk0LjIwLjYxIiwicG9ydCI6IjIzMzA5IiwiaWQiOiJjNWY3YmZhYi02NWQwLTQ3NDEtOWIxOS1iOTY2NWU2NmM2MGMiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999
+vless://3f967547-0f50-427f-8721-6c84e1428398@194.58.102.160:443?security=reality&type=tcp&sni=dorodo.ru&flow=xtls-rprx-vision&pbk=g4CnlDDpfVQF1n-cjBDLnufHCdZtYKQxWve4hXoqx38&sid=19bfe0e9bd4b8a01&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206Y09mWkpoclVtdStsbHJaNHd3ZVg2Zz09@160.236.111.82:18881
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HqfCfh6ogR2VybWFueSwgRnJhbmtmdXJ0IGFtIE1haW4gfCBbQkxdIiwiYWRkIjoiNjEuMjguMTcyLjE2MiIsInBvcnQiOiI0NzgxMCIsImlkIjoiZGU5MGQ4MDYtMDVkMS00NmEwLWFhODMtMGFhZjUzYmNjYTk3IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
 vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&security=tls&fp=firefox&sni=uk.safebridge.ir&host=uk.safebridge.ir#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
