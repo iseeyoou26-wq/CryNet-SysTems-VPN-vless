@@ -1,6 +1,6 @@
 # Подписка #1
-# Всего: 65
-# Обновлено: 2026-12-28 03:45:57
+# Всего: 66
+# Обновлено: 2026-12-28 03:48:48
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiQVhVQXhkTUR1Z3RnU0dwbTJKQXpE@213.109.147.121:21853
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999
@@ -13,6 +13,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.83.209.81:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.27:19999
 vless://54a84681-99f5-4cff-b42a-832746b0877d@time.is:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?type=ws&security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.110:19999
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
@@ -30,7 +31,6 @@ vless://54a84681-99f5-4cff-b42a-832746b0877d@www.hltv.org:443?security=tls&type=
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@cu.877774.xyz:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=none&alpn=http%2F1.1&sni=xx.jimobenpao.com&fp=chrome#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@time.is:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?type=ws&security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.198:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.198:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.72:19999?udp=1
@@ -60,6 +60,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.144:19999
 vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&path=%2F&host=uk.safebridge.ir&security=tls&sni=uk.safebridge.ir&fp=firefox&alpn=http%2F1.1&encryption=none#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&fp=edge&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.144:19999?udp=1
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?encryption=none&security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%B9%F0%9F%87%BC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&security=tls&fp=firefox&sni=uk.safebridge.ir&host=uk.safebridge.ir#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
