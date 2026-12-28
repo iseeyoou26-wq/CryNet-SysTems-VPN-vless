@@ -1,6 +1,6 @@
 # Подписка #1
-# Всего: 57
-# Обновлено: 2026-12-28 15:17:10
+# Всего: 59
+# Обновлено: 2026-12-28 15:19:17
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.125.9:19999?udp=1
@@ -53,6 +53,8 @@ vmess://eyJ2IjoiMiIsInBzIjoi8J+HufCfh7wgVGFpd2FuLCBUYW95dWFuIHwgW0JMXSIsImFkZCI6
 vless://54a84681-99f5-4cff-b42a-832746b0877d@quasarzone.com:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=none&alpn=http%2F1.1&sni=xx.jimobenpao.com&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@icook.tw:443?alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk@iikk.j7qe.47mb.a.rros.cc:9444?security=tls&sni=iikk.j7qe.47mb.a.rros.cc&insecure=1&allowInsecure=1&fp=chrome&type=tcp#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2C%20Taipei%20%7C%20%5BBL%5D
+vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@api.cherdak.me:443?type=ws&security=tls&sni=api.cherdak.me&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2F4988a090b20f2c75aede7e1984d20ad9&host=api.cherdak.me&encryption=none&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5B%2ACIDR%5D
+vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@api.cherdak.me:443?type=ws&security=tls&sni=api.cherdak.me&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2F4988a090b20f2c75aede7e1984d20ad9&host=api.cherdak.me&encryption=none&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5B%2ACIDR%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@blog.cloudflare.com:443?alpn=http/1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.hltv.org:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AF%F0%9F%87%B5%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 vmess://eyJhZGQiOiJ3d3cubnBtanMuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRjQ2QTNBIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzIiwicG9ydCI6IjQ0MyIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgQ2hpY2FnbyB8IPCfjJAgfCBbQkxdIiwic2N5IjoiYXV0byIsInNuaSI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
