@@ -1,6 +1,11 @@
 # АРХИВ
-# Всего: 756
+# Всего: 761
 
+vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?security=tls&sni=juniper-willow.cdn.cachefleet.com&type=grpc&serviceName=3s7f80c9431676f3&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
+vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?security=tls&sni=juniper-willow.cdn.cachefleet.com&type=grpc&serviceName=3s7f80c9431676f3&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
+vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?security=tls&sni=juniper-willow.cdn.cachefleet.com&type=grpc&serviceName=3s7f80c9431676f3&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
+vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?security=tls&sni=juniper-willow.cdn.cachefleet.com&type=grpc&serviceName=3s7f80c9431676f3&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
+vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?type=grpc&security=tls&fp=chrome&sni=juniper-willow.cdn.cachefleet.com&serviceName=3s7f80c9431676f3#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
 vless://187a5654-dea9-4637-b072-eb0580387ea6@129.101.102.246:443?flow=xtls-rprx-vision&security=reality&sni=starling.antiviruses.cc&fp=firefox&pbk=JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM&sid=5483a67ef2a63f1a#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 vless://187a5654-dea9-4637-b072-eb0580387ea6@129.101.103.243:443?flow=xtls-rprx-vision&security=reality&sni=media-69.antiviruses.cc&fp=firefox&pbk=WxGctlhIxPEjIbw1Y_Y39G7Ga-SirC2Zzj0tmKvGz1s&sid=2b5234ca3d680ea5#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 vless://187a5654-dea9-4637-b072-eb0580387ea6@129.101.105.235:443?flow=xtls-rprx-vision&security=reality&sni=cache-33.antiviruses.cc&fp=firefox&pbk=gOt8zu8oLVqcCPqTMm8iXpJW3sYAZi2PIWWffoWTrho&sid=1433fb27c80e792b#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
