@@ -1,9 +1,10 @@
 # Подписка #1
-# Всего: 35
-# Обновлено: 2026-12-30 06:31:36
+# Всего: 39
+# Обновлено: 2026-12-30 06:33:34
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.221.79.63:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.74:19999?udp=1
+vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443/?type=tcp&encryption=none&flow=&security=tls&sni=ru.reddotcorp.org&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.110:19999?udp=1
 vless://45b381fe-42cd-4b4c-9a4c-48cf5cbc0030@160.5.211.223:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&sni=cdn9283gf.quietharbor.party&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.110:19999
@@ -11,6 +12,8 @@ vless://cc762291-9400-426b-893d-c946555e8686@31.207.77.90:8443?security=tls&encr
 vless://cc762291-9400-426b-893d-c946555e8686@31.207.77.90:8443?security=tls&encryption=none&sni=sub2.veylr.org&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fevents&host=veylr.org&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
 vless://cc762291-9400-426b-893d-c946555e8686@31.207.77.90:8443?security=tls&encryption=none&sni=sub2.veylr.org&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fevents&host=veylr.org&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
 vless://cc762291-9400-426b-893d-c946555e8686@31.207.77.90:8443?security=tls&encryption=none&sni=sub2.veylr.org&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fevents&host=veylr.org&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
+vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
+vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443/?type=tcp&encryption=none&flow=&security=tls&sni=ru.reddotcorp.org&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.117:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.117:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.72:19999?udp=1
@@ -30,10 +33,11 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgTG9zIEFuZ2VsZXMgfCBbQkxdIiwiYWRkIjoiMjE2LjE2Ny40Ni45IiwicG9ydCI6IjUyMDgwIiwiaWQiOiJlYmRjZjM1Ny0zYmM3LTQ1NDgtODA1MS0wMjY2MjY2NjVhMmYiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii9RUXF1bi03Mzc4MDU0NDMiLCJ0eXBlIjoibm9uZSIsInRscyI6IiIsImhvc3QiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.9:19999
 vless://800a232e-97a0-4025-a3ab-afe7636ccacb@142.251.154.158:443?type=ws&security=tls&fp=firefox&sni=www.google.com&host=tm-google-cloud-129624482720.europe-central2.run.app#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999?udp=1
 vless://07af9d6f-b6c2-41e5-a4ac-13b88b28df4e@81.26.186.53:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=max.ru&pbk=Y_8zRhUBa3u3IpIkQWE0HrT62UMSzSz4D6C20VpVgVg&sid=f8beab26&fp=qq#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%5B%2ACIDR%5D%20YA
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMU5kcUNLNXdQN1VDNE1kNGFScA@43.173.115.131:36666
 vless://07af9d6f-b6c2-41e5-a4ac-13b88b28df4e@81.26.186.53:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=max.ru&pbk=Y_8zRhUBa3u3IpIkQWE0HrT62UMSzSz4D6C20VpVgVg&sid=f8beab26&fp=firefox#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%7C%20%5B%2ACIDR%5D%20YA
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999?udp=1
+vless://cc762291-9400-426b-893d-c946555e8686@31.207.77.90:8443?security=tls&sni=sub2.veylr.org&alpn=http%2F1.1&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fevents&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMU5kcUNLNXdQN1VDNE1kNGFScA@43.173.115.131:36666
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgU3QgTG91aXMgKERvd250b3duKSB8IFtCTF0iLCJhZGQiOiIxNzIuNjQuODAuMSIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJhbHBuIjoiIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJwYXRoIjoiL2xNbnNaVU40LyIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImZwIjoiIn0=
 vless://55fb4769-ff1d-4262-87e0-db263d319699@187.54.49.211:25811?security=none&type=ws&path=%2F04235e8c-cea8-4f16-8934-b704a89b40cb.live238.m3u8&host=www.baidu.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgU3QgTG91aXMgKERvd250b3duKSB8IFtCTF0iLCJhZGQiOiIxNzIuNjQuODAuMSIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6ImF1dG8iLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJwYXRoIjoiL2xNbnNaVU40LyIsInRscyI6InRscyIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwiYWxwbiI6IiIsImNzIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IiJ9
