@@ -1,6 +1,8 @@
 # АРХИВ
-# Всего: 551
+# Всего: 553
 
+vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@bs.u1.1tut1.click:443?type=grpc&security=reality&encryption=none&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&serviceName=vless-grpc-reality&mode=gun&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%7C%20%5BSNI-RU%5D%20id.vk.com
+vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@bs.u1.1tut1.click:443?type=grpc&security=reality&encryption=none&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&serviceName=vless-grpc-reality&mode=gun&fp=safari#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%7C%20%5BSNI-RU%5D%20id.vk.com
 vless://f040d169-189a-4759-86c9-424a7dab2829@rvd-surgut.store:443?type=ws&security=tls&sni=rvd-surgut.store&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=android#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5B%2ACIDR%5D
 vless://f040d169-189a-4759-86c9-424a7dab2829@rvd-surgut.store:443?type=ws&security=tls&sni=rvd-surgut.store&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5B%2ACIDR%5D
 vless://f040d169-189a-4759-86c9-424a7dab2829@rvd-surgut.store:443?type=ws&security=tls&sni=rvd-surgut.store&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5B%2ACIDR%5D
