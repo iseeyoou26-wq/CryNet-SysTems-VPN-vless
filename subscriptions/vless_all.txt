@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 12
-# Обновлено: 2027-01-01 00:19:02
+# Обновлено: 2027-01-01 00:21:12
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MmQ5NGFkZTE4MzZlYzQwMjRmN2I2YWJiNjc2NWEwMA@201.11.239.224:1443
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MmQ5NGFkZTE4MzZlYzQwMjRmN2I2YWJiNjc2NWEwMA==@a-12def5266318.auivert.ir:1443
