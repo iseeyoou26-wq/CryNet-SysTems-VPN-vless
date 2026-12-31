@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 17
-# Обновлено: 2026-12-31 23:11:23
+# Обновлено: 2026-12-31 23:12:04
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999
 vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=safari#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%5B%2ACIDR%5D%20VK
