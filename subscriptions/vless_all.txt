@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 88
-# Обновлено: 2027-01-01 02:55:28
+# Обновлено: 2027-01-01 02:56:05
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MmQ5NGFkZTE4MzZlYzQwMjRmN2I2YWJiNjc2NWEwMA==@a-12def5266318.auivert.ir:1443
 vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=edge#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B%2ACIDR%5D%20VK
