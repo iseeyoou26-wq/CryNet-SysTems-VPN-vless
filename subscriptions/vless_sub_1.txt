@@ -1,6 +1,6 @@
 # Подписка #1
-# Всего: 25
-# Обновлено: 2027-01-01 04:02:09
+# Всего: 43
+# Обновлено: 2027-01-01 04:06:38
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.198.18:19999
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MmQ5NGFkZTE4MzZlYzQwMjRmN2I2YWJiNjc2NWEwMA@201.11.239.224:1443
@@ -8,6 +8,8 @@ ss://YWVzLTI1Ni1nY206a2JLMFhpNEp0elFBZldFaDNERGJCUQ@45.196.97.184:8388
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MmQ5NGFkZTE4MzZlYzQwMjRmN2I2YWJiNjc2NWEwMA==@a-12def5266318.auivert.ir:1443
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999
+vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?alpn=http%2F1.1&fp=firefox&host=tm-google-cloud-260151848748.europe-west3.run.app&path=%2F&security=tls&sni=play.google.com&type=ws&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=tm-google-cloud-260151848748.europe-west3.run.app&path=%2F&security=tls&sni=play.google.com&type=ws&allowInsecure=0&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206R3pEcTJSaFBybUhaWmZLWFlYbnR6dz09@38.150.35.70:8444
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999?udp=1
@@ -17,13 +19,29 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpPNFl3c0JacGl2b2pVWThj@202.81.230.109:8388
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.99:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999?udp=1
+vless://05618594-885a-4c9d-91f2-39e3c59a597d@23.238.36.72:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10&sid=6b15fd7d569bef61#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgTG9zIEFuZ2VsZXMgfCBbQkxdIiwiYWRkIjoiMjMuOTQuNzguNzIiLCJwb3J0IjoiMjA1MiIsImlkIjoiYjU4NGRhMTAtOTIyMC00ZjVkLTlkNTgtYTczN2Y4NDQwMmZiIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6Ind3dy5iaW5nLmNvbSIsInBhdGgiOiIvYjU4NGRhMTAtOTIyMC00ZjVkLTlkNTgtYTczN2Y4NDQwMmZiLXZtIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
+vless://994d73ed-b176-4b91-b9f1-576e6dd0576d@158.101.28.101:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=BLT_Es0zAAnPwjQhFJPvAKB0hkM9UTqRZ_VEAJ0cEis&sid=22d20fc56aa40064#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Phoenix%20%7C%20%5BBL%5D
+vless://755fc463-e20f-40ee-88c6-2783f85da778@95.140.147.142:443?flow=xtls-rprx-vision&security=reality&sni=pro.fizdoc.ru&fp=firefox&pbk=eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4&sid=a1b2c3d4e5f6#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206N2VKQjAwcUM2aGdkWEtCVFBzdGZ6QQ@137.175.71.203:8443
+vless://d37e011f-9db7-4a80-ad00-7ebdaf07a04e@47.251.172.5:443?flow=xtls-rprx-vision&security=reality&sni=www.intel.com&fp=firefox&pbk=mBXv6dcwQX-O7qOdDzP2Z5OIy84BDo_ssfQKGFKPVWs&sid=8c83497c#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Minkler%20%7C%20%5BBL%5D
+vless://b62e3646-b84d-443c-9c94-718b646502e0@webdisk.jaggyslawa.org:443?security=reality&encryption=none&pbk=zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.foxsports.com&sid=dda5f542d835#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Santa%20Clara%20%7C%20%5BBL%5D
+vless://330c5b48-03e8-4d84-b7eb-4b08d2753d11@47.77.194.87:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=oEOM6X4syw4a-oiJfNDR-bay72nCcT-ZBdo_8lj8E0E&sid=b09a2f4d1f4e72c9#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Minkler%20%7C%20%5BBL%5D
+vless://00000000-0000-0000-0000-000000000000@47.77.216.98:443?security=reality&sni=www.bing.com&fp=firefox&pbk=gX_whckmYG2mPhzQsQdMY6gJdTBlTN0AoTe8aRYnNzs&sid=6855792d0b9093d4#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Minkler%20%7C%20%5BBL%5D
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206YktJSGIwQ2dUR2dNZ1JzQk9xSTAydz09@91.110.234.25:8443
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.99:19999
 ss://2022-blake3-aes-128-gcm:YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==@45.203.216.146:50016
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206WVRJeE4yWTJZalUwWVRRMk5XTTJPUT09Ok4yUmpNamM0WW1VdE5ETTNaaTAwTmc9PQ@45.203.216.146:50014
+vless://788e3dcd-678d-4f3b-9d05-21bba808d0a3@108.165.255.247:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=mqhLngU5Ca_Hl55BBlHU1QhNtMuac176HZhMpDY1vgA&sid=4937bba3910cddd1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 ss://2022-blake3-aes-128-gcm:YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==@45.203.216.146:50014
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206WVRJeE4yWTJZalUwWVRRMk5XTTJPUT09Ok4yUmpNamM0WW1VdE5ETTNaaTAwTmc9PQ@45.203.216.146:50013
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7AgSG9uZyBLb25nLCBUc2V1bmcgS3dhbiBPIHwgW0JMXSIsImFkZCI6IjQ1LjE1NC4xMy45OSIsInBvcnQiOiIxMDA4NiIsImlkIjoiMzNhZWQ5ODItNWViOC00NDRmLWE0MzktZWE1NTU1MmYyMjVkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIvdnBuIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
+vless://55fb4769-ff1d-4262-87e0-db263d319699@187.54.49.211:25811?security=none&type=ws&path=%2F04235e8c-cea8-4f16-8934-b704a89b40cb.live238.m3u8&host=www.baidu.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
+vless://7dc278be-437f-4688-8a7b-09a487f13a54@a71f0c39e2bd-6f84-42c7-b931-8ed2f50a7c16.8391204756.top:443?flow=xtls-rprx-vision&fp=firefox&pbk=zHkwtR5dk5aS-NU0sJNFnb3JjXqcSDC9-1TXFeO5IHQ&security=reality&sid=73110277&sni=www.oki.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%5BBL%5D
+vless://acafe29e-348d-479a-a9d5-9d711ea48f9a@129.203.128.199:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM&sid=36e01cd1ef834218#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Austin%20%28East%20Riverside%20-%20Oltorf%29%20%7C%20%5BBL%5D
+vless://55fb4769-ff1d-4262-87e0-db263d319699@187.54.49.211:25811?type=ws&security=none&path=/04235e8c-cea8-4f16-8934-b704a89b40cb.live238.m3u8#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
+vless://0088e858-5cc3-4647-92ff-70a33126d3f6@38.76.174.25:8443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=uSdnua6CyhC3gNk-5I_LEfmPI-0s1tlvnS7b42qvawY&sid=4eaa4724f89b9d08#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
+vless://3a64969c-f577-4d40-bed2-8d33b9c47783@95.169.4.17:27431?flow=xtls-rprx-vision&security=reality&sni=intel.com&fp=firefox&pbk=v9SQrIy5vVmGGf3Tm72lAeCODvJqM3qN7JDVydke8AY&sid=993414f0bb#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%28Downtown%20Los%20Angeles%29%20%7C%20%5BBL%5D
+vless://3ebca272-70f5-47b9-909b-aa94dc4ea2fb@161.33.147.111:443?flow=xtls-rprx-vision&security=reality&sni=gateway.icloud.com&fp=firefox&pbk=uyJHlLlw0f1wjit1gpLVL7mJ0Z3dCCKZ6Zfyc70cVnI&sid=d1230ab0d048f05b#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D
+vless://e12aa595-8869-4024-bb5e-73b410919f8b@87.120.107.2:443?type=tcp&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=ffi.ibragim.shop#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 vmess://eyJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgU3QgTG91aXMgKERvd250b3duKSB8IFtCTF0iLCJhZGQiOiIxNzIuNjQuODAuMSIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MifQ==
