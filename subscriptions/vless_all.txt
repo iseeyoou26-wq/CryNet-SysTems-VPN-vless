@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 57
-# Обновлено: 2027-01-01 05:31:03
+# Обновлено: 2027-01-01 05:31:56
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.198.18:19999
 vless://a5d7a287-a9ff-415f-ab81-02e1a47b88e5@185.86.147.151:10451?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%5B%2ACIDR%5D%20VK
