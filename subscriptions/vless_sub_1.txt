@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 43
-# Обновлено: 2027-01-01 10:59:20
+# Обновлено: 2027-01-01 11:00:33
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999?udp=1
@@ -25,19 +25,19 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206d2VRdGg2R2xXaU0yeFNQQXRicVh6QT09@203.13.69.57:8443
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206R3pEcTJSaFBybUhaWmZLWFlYbnR6dz09@38.150.35.70:8444
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999
-vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK
 trojan://dc59711e-f5c9-4c4f-a5e7-502a0c785561@216.167.38.175:443?security=tls&sni=216-167-38-175.sslip.io&alpn=http%2F1.1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206MGFiOWY0NjEzZjc1MzBlZmQwNDMwZWFmMTAyOTlmNTY@154.9.252.21:32513
-vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=qq#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgTG9zIEFuZ2VsZXMgfCBbQkxdIiwiYWRkIjoiMjE2LjE2Ny4zOC4xNzUiLCJwb3J0IjoiODQ0MyIsImlkIjoiZGM1OTcxMWUtZjVjOS00YzRmLWE1ZTctNTAyYTBjNzg1NTYxIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IjIxNi0xNjctMzgtMTc1LnNzbGlwLmlvIiwicGF0aCI6Ii92bTh3cyIsInRscyI6InRscyIsInNuaSI6IjIxNi0xNjctMzgtMTc1LnNzbGlwLmlvIiwiYWxwbiI6IiIsImZwIjoiIn0=
 ss://YWVzLTI1Ni1nY206N2VKQjAwcUM2aGdkWEtCVFBzdGZ6QQ@137.175.71.203:8443
-vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=safari#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpPNFl3c0JacGl2b2pVWThj@202.81.230.109:8388
-vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999?udp=1
 ss://YWVzLTI1Ni1nY206NWFVemh3OGZHVjh4UnZWeg@172.96.194.51:18760
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206YktJSGIwQ2dUR2dNZ1JzQk9xSTAydz09@91.110.234.25:8443
+vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=qq#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK
+vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK
+vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK
 vless://752a488f-1ac3-47d0-9165-6d80f1fc4b08@146.75.117.242:443?path=%2Fws&security=tls&encryption=none&insecure=0&host=piracy-android.video-streams.org&fp=firefox&type=ws&allowInsecure=0&sni=piracy-android.video-streams.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=safari#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK
 vless://f54a077f-c35e-4b13-91cd-89b1b21bce64@tr01-a.importmsk.org:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tr01.importmsk.org&allowInsecure=0#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Fatih%20%7C%20%5BBL%5D
 vless://ce14d2ec-fc18-4a8e-a541-c28e6a16a73d@129.101.109.230:443?flow=xtls-rprx-vision&security=reality&sni=raskur.stroy-comp.site&fp=firefox&pbk=rmUt8I3rRQBu3qiz_Z-kXK87f_M-4rStVM1vSJkxxTM&sid=8afda70d6054b019#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0c0lkRWI5VFNjVUZobEV1M0RnLVI5OXBxa2NKLWlPVndwNnRXZmZWa1Fj@186.244.210.86:443
