@@ -1,18 +1,6 @@
 # АРХИВ
-# Всего: 144
+# Всего: 132
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0UUdBNVJ3SlUzcGMyV0sz@216.36.111.121:8388
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphNV91cGxVQjhkTGplOXlWQXRidnVwRXl3SmFwTF9uSg@Main.sorixety.zqpm.ir:49787
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206T0kyQ2RCR0JLem1EK0FCOGh2aE9CUT09@14.1.99.77:12347
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGWmg1aWNTekI1SmJ1ZXNOY2NwQlA3TEw@45.153.129.65:8388
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGWmg1aWNTekI1SmJ1ZXNOY2NwQlA3TEw@vpn.ruby-chatgpt.cn:8388
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsZW5neXVlIQ@45.153.129.65:8313
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsZW5neXVlIQ@vpn.ruby-chatgpt.cn:8313
-ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY=@103.149.182.158:8388
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206R0FXSk1aR0pQQU4rYmpVdTk3RE1aQT09@70.153.19.3:26989
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphNV91cGxVQjhkTGplOXlWQXRidnVwRXl3SmFwTF9uSg==@Main.sorixety.zqpm.ir:5003
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206UzJYQk9YK3k5dTRtcHBKcDVDSEdrdz09@216.167.19.72:2053
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXbU5tYndnNlRENzhreGxx@192.204.39.211:8388
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?security=tls&insecure=1&allowInsecure=1&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D
 trojan://Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q@104.21.71.115:443?security=tls&allowInsecure=1&sni=libredhistoirechinois.nl.eu.org&type=ws&host=libredhistoirechinois.nl.eu.org&path=%2FtjwsLhx0SFASG4l9FERJ1g&fp=&alpn=#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%2C%20Bissen%20%7C%20%5BBL%5D
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgQ2hpY2FnbyB8IFtCTF0iLCJhZGQiOiIxMDQuMjEuODAuMTgwIiwicG9ydCI6IjQ0MyIsImlkIjoiMGNmNmQ5NzAtM2YxZC00YWFlLWE5ODktOTJhOGY3NmFlM2RiIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwic25pIjoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsInBhdGgiOiIvd3M/ZWQ9MjA0OCIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiYWxwbiI6IiIsImZwIjoiIn0=
