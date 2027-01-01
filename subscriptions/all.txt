@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 19
-# Обновлено: 2027-01-01 18:01:19
+# Обновлено: 2027-01-01 18:01:56
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.99:19999?udp=1
