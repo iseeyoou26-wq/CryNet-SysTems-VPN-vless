@@ -1,6 +1,15 @@
 # АРХИВ
-# Всего: 577
+# Всего: 586
 
+vless://1654529a-a016-2710-b2dc-4bc9895488fc@89.108.110.185:443?flow=xtls-rprx-vision&security=reality&sni=s1.api.goodxnets.com&pbk=nxpNUSJfuaGYqy0U5BQJKlZDOU3Aru6cixtMDNqH-hQ&allowInsecure=0&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://1654529a-a016-2710-b2dc-4bc9895488fc@89.108.110.185:443?flow=xtls-rprx-vision&security=reality&sni=s1.api.goodxnets.com&pbk=nxpNUSJfuaGYqy0U5BQJKlZDOU3Aru6cixtMDNqH-hQ&allowInsecure=0&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://1654529a-a016-2710-b2dc-4bc9895488fc@89.108.110.185:443?flow=xtls-rprx-vision&security=reality&sni=s1.api.goodxnets.com&pbk=nxpNUSJfuaGYqy0U5BQJKlZDOU3Aru6cixtMDNqH-hQ&allowInsecure=0&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://54219158-57ba-002a-bfb2-2186d2025912@yt4.zazazuza.ru:8443?type=grpc&security=reality&sni=strm.yandex.net&pbk=53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI&sid=fbe2d169f20b&serviceName=google.storage.v2.Storage&mode=multi&allowInsecure=0&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://54219158-57ba-002a-bfb2-2186d2025912@yt4.zazazuza.ru:8443?type=grpc&security=reality&sni=strm.yandex.net&pbk=53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI&sid=fbe2d169f20b&serviceName=google.storage.v2.Storage&mode=multi&allowInsecure=0&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://54219158-57ba-002a-bfb2-2186d2025912@yt4.zazazuza.ru:8443?type=grpc&security=reality&sni=strm.yandex.net&pbk=53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI&sid=fbe2d169f20b&serviceName=google.storage.v2.Storage&mode=multi&allowInsecure=0&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://7f99bae9-82c0-4bfd-beb9-05f3aa703cde@94.241.140.27:9446?flow=xtls-rprx-vision&security=reality&sni=moskva.taximaxim.ru&pbk=fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8&sid=09a2b7070922e8e2&allowInsecure=0&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://7f99bae9-82c0-4bfd-beb9-05f3aa703cde@94.241.140.27:9446?flow=xtls-rprx-vision&security=reality&sni=moskva.taximaxim.ru&pbk=fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8&sid=09a2b7070922e8e2&allowInsecure=0&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://7f99bae9-82c0-4bfd-beb9-05f3aa703cde@94.241.140.27:9446?flow=xtls-rprx-vision&security=reality&sni=moskva.taximaxim.ru&pbk=fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8&sid=09a2b7070922e8e2&allowInsecure=0&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
 vless://402317bc-ea52-4e8a-b943-1d834efc491d@185.86.145.21:443?encryption=none&type=ws&security=tls&sni=185.86.145.21&alpn=http%2F1.1&path=%2Fservice%2Fcollect%2Fbb904eb28610%2F&host=185.86.145.21&fp=safari#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
 vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?encryption=none&type=ws&security=tls&sni=ro.node.aleque-cdn.net&alpn=http%2F1.1&path=%2Fentry%2Faleque%2Fro&fp=android#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?encryption=none&type=ws&security=tls&sni=ro.node.aleque-cdn.net&alpn=http%2F1.1&path=%2Fentry%2Faleque%2Fro&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
