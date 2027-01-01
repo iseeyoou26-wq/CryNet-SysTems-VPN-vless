@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 19
-# Обновлено: 2027-01-01 17:59:55
+# Обновлено: 2027-01-01 18:01:19
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999?udp=1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.99:19999?udp=1
@@ -9,11 +9,11 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206R3pEcTJSaFBybUhaWmZLWFlYbnR6dz09@38.150.35.70:8444
-vless://fa854e86-58f8-402a-829e-8f32d5b38c89@sub-edge-08-1g.xrent.cloud:10488?security=reality&encryption=none&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ligastavok.ru&sid=f28145401b4f633a&fp=safari#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
+vless://fa854e86-58f8-402a-829e-8f32d5b38c89@sub-edge-08-1g.xrent.cloud:10488?security=reality&encryption=none&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ligastavok.ru&sid=f28145401b4f633a&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999?udp=1
 ss://YWVzLTI1Ni1nY206NWFVemh3OGZHVjh4UnZWeg==@c33s1.portablesubmarines.com:18760
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999
-vless://fa854e86-58f8-402a-829e-8f32d5b38c89@sub-edge-08-1g.xrent.cloud:10488?security=reality&encryption=none&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ligastavok.ru&sid=f28145401b4f633a&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
+vless://fa854e86-58f8-402a-829e-8f32d5b38c89@sub-edge-08-1g.xrent.cloud:10488?security=reality&encryption=none&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ligastavok.ru&sid=f28145401b4f633a&fp=safari#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
 vless://fa854e86-58f8-402a-829e-8f32d5b38c89@sub-edge-08-1g.xrent.cloud:10488?security=reality&encryption=none&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ligastavok.ru&sid=f28145401b4f633a&fp=qq#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
 ss://YWVzLTI1Ni1nY206NWFVemh3OGZHVjh4UnZWeg@172.96.194.51:18760
 vless://627d2f8b-732f-4089-9288-9eb48b9d3a39@18.136.202.250:443?&security=reality&flow=xtls-rprx-vision&pbk=jWtytRxB31Gi9JFRAOqEfspHv-wcVnDRWQzbAViSi2c&sid=183dc5f4be0abfb8&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=%2F#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%5BBL%5D
