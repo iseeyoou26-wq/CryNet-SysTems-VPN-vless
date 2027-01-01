@@ -1,23 +1,5 @@
 # Подписка #1
-# Всего: 19
-# Обновлено: 2027-01-01 18:02:49
+# Всего: 1
+# Обновлено: 2027-01-01 19:05:01
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999?udp=1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.99:19999?udp=1
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206R3pEcTJSaFBybUhaWmZLWFlYbnR6dz09@38.150.35.70:8444
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.99:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999?udp=1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999?udp=1
-vless://fa854e86-58f8-402a-829e-8f32d5b38c89@sub-edge-08-1g.xrent.cloud:10488?security=reality&encryption=none&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ligastavok.ru&sid=f28145401b4f633a&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
-ss://YWVzLTI1Ni1nY206NWFVemh3OGZHVjh4UnZWeg@172.96.194.51:18760
-ss://YWVzLTI1Ni1nY206NWFVemh3OGZHVjh4UnZWeg==@c33s1.portablesubmarines.com:18760
-vless://fa854e86-58f8-402a-829e-8f32d5b38c89@sub-edge-08-1g.xrent.cloud:10488?security=reality&encryption=none&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ligastavok.ru&sid=f28145401b4f633a&fp=safari#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
-vless://fa854e86-58f8-402a-829e-8f32d5b38c89@sub-edge-08-1g.xrent.cloud:10488?security=reality&encryption=none&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=ligastavok.ru&sid=f28145401b4f633a&fp=qq#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
-vless://627d2f8b-732f-4089-9288-9eb48b9d3a39@18.136.202.250:443?&security=reality&flow=xtls-rprx-vision&pbk=jWtytRxB31Gi9JFRAOqEfspHv-wcVnDRWQzbAViSi2c&sid=183dc5f4be0abfb8&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=%2F#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%5BBL%5D
-vless://627d2f8b-732f-4089-9288-9eb48b9d3a39@18.136.202.250:443?type=tcp&security=reality&path=/&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&pbk=jWtytRxB31Gi9JFRAOqEfspHv-wcVnDRWQzbAViSi2c&sid=183dc5f4be0abfb8#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%5BBL%5D
-ss://YWVzLTI1Ni1nY206MGFiOWY0NjEzZjc1MzBlZmQwNDMwZWFmMTAyOTlmNTY@154.9.252.21:32513
-vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D%20VK
-vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=qq#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D%20VK
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgU3QgTG91aXMgKERvd250b3duKSB8IFtCTF0iLCJhZGQiOiIxNzIuNjQuODAuMSIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJhbHBuIjoiIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJwYXRoIjoiL2xNbnNaVU40LyIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImZwIjoiIn0=
