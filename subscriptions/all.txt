@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 22
-# Обновлено: 2027-01-01 14:56:52
+# Обновлено: 2027-01-01 14:59:49
 
 vless://e8b7abeb-98d4-44b6-ba91-3adae6086108@eu121.cdn77.icu:443?security=reality&encryption=none&pbk=zYNnGVEkMFCUR_9NcYeaXfm9A_L-PP6iG2sIIST6S0M&headerType=none&fp=firefox&type=tcp&sni=eu121.cdn77.icu&sid=1ed136481e0ede74#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Atlanta%20%28Midtown%20Atlanta%29%20%7C%20%5BBL%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999?udp=1
