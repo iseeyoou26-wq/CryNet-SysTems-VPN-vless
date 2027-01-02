@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 27
-# Обновлено: 2027-01-02 09:44:10
+# Обновлено: 2027-01-02 09:44:51
 
 vless://dfe49a89-1d79-4261-8d2b-0a0a0f226f5c@163.123.143.13:443/?type=tcp&encryption=none&flow=&security=tls&sni=media2d0d06a9.luivert.ir&fp=firefox#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%2C%20Varna%20%28Asparuhovo%29%20%7C%20%5BBL%5D
 vless://fd2b9390-a192-416b-a5aa-d36032109cb3@cdn.id.supercell.com:443?encryption=none&security=tls&sni=d2h008me94llq4.cloudfront.net&type=ws&path=%2Fddeb189f4c124344a2023128&host=d2h008me94llq4.cloudfront.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Eschborn%20%7C%20%5BBL%5D
