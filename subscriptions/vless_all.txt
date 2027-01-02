@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 12
-# Обновлено: 2027-01-02 10:58:31
+# Обновлено: 2027-01-02 10:59:07
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999
 vless://c77f2931-db22-4823-b9f8-492b2d8b622c@cdn.id.supercell.com:443?encryption=none&type=ws&host=dm7i0711dbuto.cloudfront.net&path=%2Ff245f1863fca206ceacb5895&security=tls&sni=dm7i0711dbuto.cloudfront.net&alpn=http%2F1.1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Eschborn%20%7C%20%5BBL%5D
