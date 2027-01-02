@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 26
-# Обновлено: 2027-01-02 09:43:27
+# Всего: 27
+# Обновлено: 2027-01-02 09:44:25
 
 vless://dfe49a89-1d79-4261-8d2b-0a0a0f226f5c@163.123.143.13:443/?type=tcp&encryption=none&flow=&security=tls&sni=media2d0d06a9.luivert.ir&fp=firefox#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%2C%20Varna%20%28Asparuhovo%29%20%7C%20%5BBL%5D
 vless://fd2b9390-a192-416b-a5aa-d36032109cb3@cdn.id.supercell.com:443?encryption=none&security=tls&sni=d2h008me94llq4.cloudfront.net&type=ws&path=%2Fddeb189f4c124344a2023128&host=d2h008me94llq4.cloudfront.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Eschborn%20%7C%20%5BBL%5D
@@ -26,5 +26,6 @@ vless://a06acf13-33f2-4c78-bb0d-78d054e8e223@141.11.138.36:443/?type=tcp&encrypt
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.153:19999?udp=1
 vless://9982bbea-5cc8-42d2-ac8f-1815426ef3df@13.214.104.187:65473?security=reality&sni=aws.amazon.com&fp=chrome&flow=xtls-rprx-vision&pbk=fWVC_NR850JIr4nrCfYfvX3ctG4XvKy6ngJ2MPe8Hn0&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://bd935b80-fbcf-4c71-b3bb-f3a56081624b@e8a4fat.de36.garnetvale.icu:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=e8a4fat.de36.garnetvale.icu&fp=firefox&security=reality&pbk=SOVbXd7wgZc7eJ26XVJHHs0SL60TsJLkBk3T_i5rJTA&sid=733489ff15cccdc3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@5.178.85.134:443?flow=xtls-rprx-vision&security=reality&sni=crank.kachow.ink&pbk=Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ&sid=5c12900f3fc5d9ee&encryption=none&type=tcp&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D
 vless://ea800f9e-ca6c-11ef-8e74-f23c913c8d2b@0e05f970-tki800-traezq-1t5n1.hk2.hyhuawei.com:443?security=reality&type=tcp&sni=download.windowsupdate.com&fp=chrome&pbk=c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Kwu%20Tung%20%7C%20%5BBL%5D
 vless://25ccf835-ec63-4032-9426-4a97ad7904c6@168.138.194.15:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.microsoft.com&fp=firefox&pbk=XNpXOMmP2PwEY_Mw8ATpMg8MoLtMMzXUa33epDX_hVs&sid=58e39922#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D
