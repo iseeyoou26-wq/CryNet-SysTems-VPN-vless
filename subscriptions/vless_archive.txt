@@ -1,6 +1,11 @@
 # АРХИВ
-# Всего: 408
+# Всего: 413
 
+vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@5.178.85.134:443?flow=xtls-rprx-vision&security=reality&sni=crank.kachow.ink&pbk=Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ&sid=5c12900f3fc5d9ee&encryption=none&type=tcp&fp=android#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
+vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@5.178.85.134:443?flow=xtls-rprx-vision&security=reality&sni=crank.kachow.ink&pbk=Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ&sid=5c12900f3fc5d9ee&encryption=none&type=tcp&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%5B%2ACIDR%5D
+vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@5.178.85.134:443?flow=xtls-rprx-vision&security=reality&sni=crank.kachow.ink&pbk=Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ&sid=5c12900f3fc5d9ee&encryption=none&type=tcp&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%5B%2ACIDR%5D
+vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@5.178.85.134:443?flow=xtls-rprx-vision&security=reality&sni=crank.kachow.ink&pbk=Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ&sid=5c12900f3fc5d9ee&encryption=none&type=tcp&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B7%F0%9F%87%BA%20%5B%2ACIDR%5D
+vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@5.178.85.134:443?flow=xtls-rprx-vision&security=reality&sni=crank.kachow.ink&pbk=Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ&sid=5c12900f3fc5d9ee&encryption=none&type=tcp&fp=safari#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B7%F0%9F%87%BA%20%5B%2ACIDR%5D
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&fp=chrome&type=ws&sni=site.check-looks.space&host=site.check-looks.space&alpn=http%2F1.1#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&sni=site.check-looks.space&fp=&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&sni=site.check-looks.space&fp=chrome&type=ws&host=site.check-looks.space&packetEncoding=xudp&encryption=none#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
