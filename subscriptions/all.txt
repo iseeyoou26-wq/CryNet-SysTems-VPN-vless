@@ -1,16 +1,5 @@
 # ВСЕ РАБОЧИЕ
-# Всего: 12
-# Обновлено: 2027-01-02 08:32:25
+# Всего: 1
+# Обновлено: 2027-01-02 09:35:16
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999?udp=1
-vless://36b84896-55e0-434c-9fa2-08739b8db2da@163.123.143.13:4433/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=media2d0d06a9.luivert.ir&fp=firefox&security=reality&pbk=4s4HdwW-daIUX0AqsgwA8TmsGh4FT3bonTWpqxAM2mI&sid=92f3107a5c8efe87#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%2C%20Varna%20%28Asparuhovo%29%20%7C%20%5BBL%5D
-vless://55952c88-c044-4775-a20b-b50ef86b13f2@sos.v4.rnpteam.com:443?path=%2F&security=tls&encryption=none&host=force-xn.lorqina.ir&type=ws&sni=force-xn.lorqina.ir#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?type=ws&security=tls&fp=firefox&sni=play.google.com&host=tm-google-cloud-260151848748.europe-west3.run.app#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?alpn=http%2F1.1&fp=firefox&host=tm-google-cloud-260151848748.europe-west3.run.app&path=%2F&security=tls&sni=play.google.com&type=ws&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?allowInsecure=0&alpn=http%2F1.1&encryption=none&fp=chrome&host=tm-google-cloud-260151848748.europe-west3.run.app&path=%2F&security=tls&sni=play.google.com&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://dfe49a89-1d79-4261-8d2b-0a0a0f226f5c@163.123.143.13:443/?type=tcp&encryption=none&flow=&security=tls&sni=media2d0d06a9.luivert.ir&fp=firefox#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%2C%20Varna%20%28Asparuhovo%29%20%7C%20%5BBL%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999?udp=1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.153:19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.153:19999?udp=1
+vmess://eyJhZGQiOiJ0YW5lbC5nYWZlZ2VwLmlyIiwiYWlkIjoiMCIsImlkIjoiZjE3OTIyNTItMWQxNy00NjY1LWE5ZDgtYjg5NTM4ZWYyZGI3IiwibmV0IjoidGNwIiwicG9ydCI6IjgwODAiLCJwcyI6IvCfh6nwn4eqIEdlcm1hbnksIE51cmVtYmVyZyB8IFtCTF0iLCJzY3kiOiJhdXRvIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInRscyI6IiIsImhvc3QiOiIiLCJwYXRoIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
