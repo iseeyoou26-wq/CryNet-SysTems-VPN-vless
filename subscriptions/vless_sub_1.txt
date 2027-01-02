@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 23
-# Обновлено: 2027-01-02 14:42:01
+# Обновлено: 2027-01-02 14:42:37
 
 vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@37.49.229.54:443?flow=xtls-rprx-vision&security=reality&sni=media.rustle.vip&fp=firefox&pbk=oVHeon8tSGGG8ToktcgwBrAa0uTEaannTR9yZKShtiQ&sid=8bee1ab3244896b4#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 vless://c77f2931-db22-4823-b9f8-492b2d8b622c@cdn.id.supercell.com:443?encryption=none&type=ws&host=dm7i0711dbuto.cloudfront.net&path=%2Ff245f1863fca206ceacb5895&security=tls&sni=dm7i0711dbuto.cloudfront.net&alpn=http%2F1.1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Eschborn%20%7C%20%5BBL%5D
