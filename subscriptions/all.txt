@@ -1,6 +1,6 @@
 # ВСЕ РАБОЧИЕ
 # Всего: 15
-# Обновлено: 2027-01-02 15:55:09
+# Обновлено: 2027-01-02 15:55:46
 
 vless://fd2b9390-a192-416b-a5aa-d36032109cb3@cdn.id.supercell.com:443?encryption=none&security=tls&sni=d2h008me94llq4.cloudfront.net&type=ws&path=%2Fddeb189f4c124344a2023128&host=d2h008me94llq4.cloudfront.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Eschborn%20%7C%20%5BBL%5D
 vless://fd2b9390-a192-416b-a5aa-d36032109cb3@cdn.id.supercell.com:443?type=ws&security=tls&path=%2Fddeb189f4c124344a2023128&host=d2h008me94llq4.cloudfront.net&sni=d2h008me94llq4.cloudfront.net&fp=chrome&alpn=http%2F1.1&allowInsecure=0&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Eschborn%20%7C%20%5BBL%5D
