@@ -1,6 +1,6 @@
 # Подписка #1
 # Всего: 15
-# Обновлено: 2027-01-02 07:01:44
+# Обновлено: 2027-01-02 07:02:20
 
 vless://f06b7460-1371-4dfa-a37d-be983ae74827@23.227.38.74:2083?&security=tls&fp=chrome&sni=q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv&type=ws&headerType=none&host=q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv&path=%2F#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 vless://36b84896-55e0-434c-9fa2-08739b8db2da@163.123.143.13:4433/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=media2d0d06a9.luivert.ir&fp=firefox&security=reality&pbk=4s4HdwW-daIUX0AqsgwA8TmsGh4FT3bonTWpqxAM2mI&sid=92f3107a5c8efe87#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%2C%20Varna%20%28Asparuhovo%29%20%7C%20%5BBL%5D
